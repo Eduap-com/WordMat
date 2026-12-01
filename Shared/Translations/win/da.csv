@@ -1894,3 +1894,5 @@
 1893#£Lille skrift
 1894#£Mellem skrift
 1895#£Stor skrift
+1896#£Mellemrum som tusindtalsseparator
+1897#£Tal i resultater skrives med mellemrum mellem tusinderne, fx 12 345 678. Tal, der er indtastet med mellemrum, forstås altid.

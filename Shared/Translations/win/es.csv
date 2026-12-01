@@ -1894,3 +1894,5 @@
 1893#£Texto pequeño
 1894#£Texto mediano
 1895#£Texto grande
+1896#£Espacio como separador de miles
+1897#£Los números de los resultados se escriben con un espacio entre los millares, p. ej. 12 345 678. Los números escritos con espacios siempre se entienden.

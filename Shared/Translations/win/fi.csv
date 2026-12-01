@@ -1894,3 +1894,5 @@
 1893#£Pieni teksti
 1894#£Keskikokoinen teksti
 1895#£Suuri teksti
+1896#£Välilyönti tuhaterottimena
+1897#£Tulosten luvut kirjoitetaan välilyönnillä tuhansien välissä, esim. 12 345 678. Välilyönneillä kirjoitetut luvut ymmärretään aina.

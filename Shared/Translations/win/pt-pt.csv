@@ -1894,3 +1894,5 @@
 1893#£Texto pequeno
 1894#£Texto médio
 1895#£Texto grande
+1896#£Espaço como separador de milhares
+1897#£Os números nos resultados são escritos com um espaço entre os milhares, p. ex. 12 345 678. Os números escritos com espaços são sempre compreendidos.

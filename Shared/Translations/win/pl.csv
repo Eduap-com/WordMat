@@ -1894,3 +1894,5 @@
 1893#£Maly tekst
 1894#£Sredni tekst
 1895#£Duzy tekst
+1896#£Spacja jako separator tysiecy
+1897#£Liczby w wynikach sa zapisywane ze spacja miedzy tysiacami, np. 12 345 678. Liczby wpisane ze spacjami sa zawsze rozumiane.

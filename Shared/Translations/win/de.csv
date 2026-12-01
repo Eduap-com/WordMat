@@ -1894,3 +1894,5 @@
 1893#£Kleine Schrift
 1894#£Mittlere Schrift
 1895#£Groﬂe Schrift
+1896#£Leerzeichen als Tausendertrennzeichen
+1897#£Zahlen in Ergebnissen werden mit einem Leerzeichen zwischen den Tausendern geschrieben, z. B. 12 345 678. Mit Leerzeichen eingegebene Zahlen werden immer verstanden.

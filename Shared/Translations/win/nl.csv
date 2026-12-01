@@ -1894,3 +1894,5 @@
 1893#£Kleine tekst
 1894#£Middelgrote tekst
 1895#£Grote tekst
+1896#£Spatie als scheidingsteken voor duizendtallen
+1897#£Getallen in resultaten worden met een spatie tussen de duizendtallen geschreven, bijv. 12 345 678. Getallen die met spaties zijn getypt, worden altijd begrepen.

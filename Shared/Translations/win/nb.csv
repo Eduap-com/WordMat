@@ -1894,3 +1894,5 @@
 1893#£Liten skrift
 1894#£Middels skrift
 1895#£Stor skrift
+1896#£Mellomrom som tusenskilletegn
+1897#£Tall i resultater skrives med mellomrom mellom tusenene, f.eks. 12 345 678. Tall som er skrevet inn med mellomrom, forstås alltid.

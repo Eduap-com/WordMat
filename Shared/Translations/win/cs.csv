@@ -1894,3 +1894,5 @@
 1893#£Malé písmo
 1894#£Strední písmo
 1895#£Velké písmo
+1896#£Mezera jako oddelovac tisícu
+1897#£Císla ve výsledcích se zapisují s mezerou mezi tisíci, napr. 12 345 678. Císla zadaná s mezerami jsou vzdy rozpoznána.
