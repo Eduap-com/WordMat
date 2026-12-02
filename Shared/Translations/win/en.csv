@@ -1896,3 +1896,4 @@
 1895#£Large text
 1896#£Space as thousands separator
 1897#£Numbers in results are written with a space between the thousands, e.g. 12 345 678. Numbers typed with spaces are always understood.
+1898#£The expression is not an equation, so it cannot be solved.\nIf you meant Calculate, use the keyboard shortcut Alt + B.
