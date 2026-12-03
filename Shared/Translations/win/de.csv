@@ -1025,7 +1025,7 @@
 1024#£Es gibt eine neue Version von WordMat, die zum Download bereitsteht. \nNachrichten:  \n{1}\nSie werden nun auf die Download-Seite weitergeleitet
 1025#£Es gab einen Fehler im Zusammenhang mit der Überprüfung nach einem Update. Sie werden jetzt zur Website weitergeleitet, wo Sie sehen können, ob es ein neues Update gibt. Die aktuelle Version lautet: {1}
 1026#£Das Update kann auf diesem Computer nicht automatisch heruntergeladen werden (die MathMenu.dll von WordMat fehlt oder eine ältere Version). Sie werden nun auf die Download-Seite weitergeleitet.
-1027#£Herunterladen der Installationsdatei
+1027#£Wird heruntergeladen
 1028#£Die Installationsdatei hat keine gültige digitale Signatur von Eduap. Sie wurde erneut gelöscht.
 1029#£Die Installationsdatei wurde nicht korrekt heruntergeladen
 1030#£Die Installationsdatei wurde heruntergeladen. \nKlicken Sie auf OK, um das Update zu starten. Sie werden aufgefordert, Word zu speichern und zu schließen.

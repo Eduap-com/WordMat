@@ -1025,7 +1025,7 @@
 1024#£Det finns en ny version av WordMat redo att laddas ner. \nNyheter:  \n{1}\nDu kommer nu att omdirigeras till nedladdningssidan
 1025#£Det uppstod ett fel i samband med att kontrollera om en uppdatering skulle finnas. Du kommer nu att skickas till webbplatsen där du kan se om det finns en ny uppdatering. Den nuvarande versionen är: {1}
 1026#£Uppdateringen kan inte laddas ner automatiskt på denna dator (WordMats MathMenu.dll saknas eller en äldre version). Du kommer nu att omdirigeras till nedladdningssidan.
-1027#£Nedladdning av installationsfilen
+1027#£Laddar ned
 1028#£Installationsfilen har ingen giltig digital signatur från Eduap. Den har raderats igen.
 1029#£Installationsfilen laddades inte ner korrekt
 1030#£Installationsfilen har laddats ner. \nKlicka på OK för att starta uppdateringen. Du kommer att bli ombedd att spara och stänga Word.

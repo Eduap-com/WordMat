@@ -1025,7 +1025,7 @@
 1024#£Une nouvelle version de WordMat est prête à être téléchargée. \nActualités :  \n{1}\nVous serez désormais redirigé vers la page de téléchargement
 1025#£Il y a eu une erreur liée à la vérification d'une mise à jour. Vous serez désormais envoyé sur le site web, où vous pourrez vérifier s'il y a une nouvelle mise à jour. La version actuelle est : {1}
 1026#£La mise à jour ne peut pas être téléchargée automatiquement sur cet ordinateur (le MathMenu.dll de WordMat manque ou une version plus ancienne). Vous serez alors redirigé vers la page de téléchargement.
-1027#£Téléchargement du fichier d'installation
+1027#£Téléchargement
 1028#£Le fichier d'installation ne possède pas de signature numérique valide d'Eduap. Il a de nouveau été supprimé.
 1029#£Le fichier d'installation n'a pas été téléchargé correctement
 1030#£Le fichier d'installation a été téléchargé. \nCliquez sur OK pour lancer la mise à jour. Vous serez invité à enregistrer et fermer Word.
