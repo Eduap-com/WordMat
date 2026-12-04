@@ -1897,3 +1897,8 @@
 1896#£Mellemrum som tusindtalsseparator
 1897#£Tal i resultater skrives med mellemrum mellem tusinderne, fx 12 345 678. Tal, der er indtastet med mellemrum, forstås altid.
 1898#£Udtrykket er ikke en ligning og kan derfor ikke løses.\nHvis du mente beregn så brug tastaturgenvejen Alt + B.
+1899#£Solens radius
+1900#£Med enheder
+1901#£{1} valgt
+1902#£Alle
+1903#£Uden flueben skrives kun tallene, fx c=299792458 i stedet for c=299792458 m/s. Brug det, når enheder er slået fra.

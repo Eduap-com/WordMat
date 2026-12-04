@@ -1897,3 +1897,8 @@
 1896#£Espacio como separador de miles
 1897#£Los números de los resultados se escriben con un espacio entre los millares, p. ej. 12 345 678. Los números escritos con espacios siempre se entienden.
 1898#£La expresión no es una ecuación, por lo que no puede resolverse.\nSi querías decir Calcular, usa el atajo de teclado Alt + B.
+1899#£Radio del sol
+1900#£Con unidades
+1901#£{1} seleccionadas
+1902#£Todas
+1903#£Sin la marca de verificación solo se escriben los números, por ejemplo, c=299792458 en lugar de c=299792458 m/s. Úsalo cuando las unidades estén desactivadas.

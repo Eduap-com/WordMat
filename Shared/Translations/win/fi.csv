@@ -1897,3 +1897,8 @@
 1896#£Välilyönti tuhaterottimena
 1897#£Tulosten luvut kirjoitetaan välilyönnillä tuhansien välissä, esim. 12 345 678. Välilyönneillä kirjoitetut luvut ymmärretään aina.
 1898#£Lauseke ei ole yhtälö, joten sitä ei voi ratkaista.\nJos tarkoitit Laskea, käytä pikanäppäintä Alt + B.
+1899#£Auringon säde
+1900#£Yksiköiden kanssa
+1901#£{1} valittu
+1902#£Kaikki
+1903#£Ilman valintamerkkiä kirjoitetaan vain luvut, esim. c=299792458 eikä c=299792458 m/s. Käytä sitä, kun yksiköt ovat pois päältä.

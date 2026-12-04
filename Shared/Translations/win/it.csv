@@ -1897,3 +1897,8 @@
 1896#£Spazio come separatore delle migliaia
 1897#£I numeri nei risultati sono scritti con uno spazio tra le migliaia, ad es. 12 345 678. I numeri digitati con spazi vengono sempre compresi.
 1898#£L'espressione non è un'equazione, quindi non può essere risolta.\nSe intendevi Calcolare, usa la scorciatoia da tastiera Alt + B.
+1899#£Raggio del sole
+1900#£Con unità
+1901#£{1} selezionate
+1902#£Tutte
+1903#£Senza il segno di spunta vengono scritti solo i numeri, ad esempio c=299792458 invece di c=299792458 m/s. Usalo quando le unità sono disattivate.

@@ -1897,3 +1897,8 @@
 1896#£Spatie als scheidingsteken voor duizendtallen
 1897#£Getallen in resultaten worden met een spatie tussen de duizendtallen geschreven, bijv. 12 345 678. Getallen die met spaties zijn getypt, worden altijd begrepen.
 1898#£De uitdrukking is geen vergelijking, dus deze kan niet worden opgelost.\nAls je Berekenen bedoelde, gebruik dan de sneltoets Alt + B.
+1899#£Straal van de zon
+1900#£Met eenheden
+1901#£{1} geselecteerd
+1902#£Alle
+1903#£Zonder vinkje worden alleen de cijfers geschreven, bijvoorbeeld c=299792458 in plaats van c=299792458 m/s. Gebruik het wanneer eenheden zijn uitgeschakeld.

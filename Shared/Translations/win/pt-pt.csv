@@ -1897,3 +1897,8 @@
 1896#£Espaço como separador de milhares
 1897#£Os números nos resultados são escritos com um espaço entre os milhares, p. ex. 12 345 678. Os números escritos com espaços são sempre compreendidos.
 1898#£A expressão não é uma equação, pelo que não pode ser resolvida.\nSe queria dizer Calcular, utilize o atalho de teclado Alt + B.
+1899#£Raio do sol
+1900#£Com unidades
+1901#£{1} selecionadas
+1902#£Todas
+1903#£Sem a marca de verificação, apenas os números são escritos, por exemplo, c=299792458 em vez de c=299792458 m/s. Utilize-o quando as unidades estiverem desligadas.

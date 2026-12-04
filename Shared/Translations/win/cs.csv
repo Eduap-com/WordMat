@@ -1897,3 +1897,8 @@
 1896#£Mezera jako oddelovac tisícu
 1897#£Císla ve výsledcích se zapisují s mezerou mezi tisíci, napr. 12 345 678. Císla zadaná s mezerami jsou vzdy rozpoznána.
 1898#£Výraz není rovnice, takze jej nelze vyresit.\nPokud jste meli na mysli Vypocítat, pouzijte klávesovou zkratku Alt + B.
+1899#£Polomer slunce
+1900#£S jednotkami
+1901#£Vybráno: {1}
+1902#£Vsechny
+1903#£Bez zaskrtnutí se písí pouze císla, napr. c=299792458 místo c=299792458 m/s. Pouzijte ho, kdyz jsou jednotky vypnuté.

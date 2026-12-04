@@ -1897,3 +1897,8 @@
 1896#£Mellanslag som tusentalsavgränsare
 1897#£Tal i resultat skrivs med mellanslag mellan tusentalen, t.ex. 12 345 678. Tal som skrivits med mellanslag förstås alltid.
 1898#£Uttrycket är inte en ekvation, så det kan inte lösas.\nOm du menade Beräkna, använd kortkommandot Alt + B.
+1899#£Solens radie
+1900#£Med enheter
+1901#£{1} valda
+1902#£Alla
+1903#£Utan bocken skrivs endast talen, t.ex. c=299792458 istället för c=299792458 m/s. Använd det när enheter är avstängda.

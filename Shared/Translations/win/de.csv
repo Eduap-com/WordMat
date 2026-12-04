@@ -1897,3 +1897,8 @@
 1896#£Leerzeichen als Tausendertrennzeichen
 1897#£Zahlen in Ergebnissen werden mit einem Leerzeichen zwischen den Tausendern geschrieben, z. B. 12 345 678. Mit Leerzeichen eingegebene Zahlen werden immer verstanden.
 1898#£Der Ausdruck ist keine Gleichung, daher kann er nicht gelöst werden.\nWenn Sie Berechnen meinten, verwenden Sie die Tastenkombination Alt + B.
+1899#£Sonnenradius
+1900#£Mit Einheiten
+1901#£{1} ausgewählt
+1902#£Alle
+1903#£Ohne Häkchen werden nur die Zahlen geschrieben, z. B. c=299792458 statt c=299792458 m/s. Verwenden Sie es, wenn Einheiten ausgeschaltet sind.

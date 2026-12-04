@@ -1897,3 +1897,8 @@
 1896#£Tühik tuhandete eraldajana
 1897#£Tulemuste arvud kirjutatakse tühikuga tuhandete vahel, nt 12 345 678. Tühikutega sisestatud arve mõistetakse alati.
 1898#£Avaldis ei ole võrrand, seega seda ei saa lahendada.\nKui pidasid silmas Arvutama, kasuta kiirklahvi Alt + B.
+1899#£Päikese raadius
+1900#£Üksustega
+1901#£{1} valitud
+1902#£Kõik
+1903#£Ilma linnukeseta kirjutatakse ainult arvud, nt c=299792458, mitte c=299792458 m/s. Kasuta seda, kui ühikud on välja lülitatud.
