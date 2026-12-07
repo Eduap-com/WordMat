@@ -1293,11 +1293,11 @@
 1292#£L'equazione non aveva soluzioni nell'insieme di definizioni {1}
 1293#£L'equazione non aveva soluzioni in {2} per la variabile {1}
 1294#£Scrivi {1}x dopo l'espressione nell'integrale (ad esempio {2}x^2 {1}x)
-1295#£L'equazione contiene una struttura che VBACAS non può ancora calcolare: \n\n      {1}
+1295#£L'equazione contiene una struttura che WordMat+ CAS non può ancora calcolare: \n\n      {1}
 1296#£Scrivi la somma con k=a sotto e b sopra il carattere (ad esempio k=1 e n)
-1297#£L'equazione contiene un accento che VBACAS non può ancora calcolare: \n\n      {1}
-1298#£L'equazione contiene una struttura che VBACAS non può ancora calcolare (un array di equazioni multi-riga): \n\n      {1}
-1299#£L'equazione contiene una struttura che VBACAS non può ancora calcolare (ad esempio somma, integrale, limite, matrice o accento): \n\n      {1}
+1297#£L'equazione contiene un accento che WordMat+ CAS non può ancora calcolare: \n\n      {1}
+1298#£L'equazione contiene una struttura che WordMat+ CAS non può ancora calcolare (un array di equazioni multi-riga): \n\n      {1}
+1299#£L'equazione contiene una struttura che WordMat+ CAS non può ancora calcolare (ad esempio somma, integrale, limite, matrice o accento): \n\n      {1}
 1300#£Scrivi {1}x {1}y dopo l'espressione nell'integrale doppio (ad esempio {2}x·y {1}x {1}y)
 1301#£L'integrale deve avere {1} differenziali (ad esempio {2}x {2}y)
 1302#£L'equazione sembra includere:
@@ -1415,7 +1415,7 @@
 1414#£Facoltà è definita solo per numeri interi
 1415#£Facoltà è definita solo per numeri >= 0
 1416#£Il numero è troppo alto per i docenti
-1417#£Il numero è troppo grande - VBACAS non può calcolare la facoltà dei numeri superiori a 170 come numeri decimali
+1417#£Il numero è troppo grande - WordMat+ CAS non può calcolare la facoltà dei numeri superiori a 170 come numeri decimali
 1418#£desolve deve avere un'equazione differenziale, ad esempio desolve(y'=2y)
 1419#£L'equazione differenziale deve essere un'equazione, ad esempio y'=2y
 1420#£L'argomento {1} in desolve non è compreso
@@ -1455,8 +1455,8 @@
 1454#£Seleziona le equazioni da cui eliminare le variabili.
 1455#£Seleziona almeno due equazioni per eliminare variabili (ad esempio, x=2t+1 e y=t^2).
 1456#£Posizionare il cursore nell'equazione differenziale da risolvere.
-1457#£Non esiste una licenza WordMat+ attiva. \n\nWordMat+ può ancora essere utilizzato, ma queste funzioni non sono attive: {1}CAS di WordMat+ (VBACAS). I grafi Maxima o GeoGe{1}bra sono conteggiati nella finestra GeoGebra di WordMat. Sono visualizzati nel browser{1} Inserimento di formule dalla collezione di formule{1}Regressione sinusoidale{1} Menu personalizza\n\nClicca su OK per andare a www.wordmat.dk
-1458#£Non esiste una licenza WordMat+ attiva, quindi il CAS di WordMat+ (VBACAS) non può essere utilizzato, e né Maxima né GeoGebra possono essere usati su questo computer. Scegline uno sotto Impostazioni, installa WordMat con Maxima o rinnova la licenza su www.wordmat.dk.
+1457#£Non esiste una licenza WordMat+ attiva. \n\nWordMat+ può ancora essere utilizzato, ma queste funzioni non sono attive: {1}CAS di WordMat+ (WordMat+ CAS). I grafi Maxima o GeoGe{1}bra sono conteggiati nella finestra GeoGebra di WordMat. Sono visualizzati nel browser{1} Inserimento di formule dalla collezione di formule{1}Regressione sinusoidale{1} Menu personalizza\n\nClicca su OK per andare a www.wordmat.dk
+1458#£Non esiste una licenza WordMat+ attiva, quindi il CAS di WordMat+ (WordMat+ CAS) non può essere utilizzato, e né Maxima né GeoGebra possono essere usati su questo computer. Scegline uno sotto Impostazioni, installa WordMat con Maxima o rinnova la licenza su www.wordmat.dk.
 1459#£Maxima non fa parte di questa versione di WordMat+
 1460#£L'equazione è già numerata.
 1461#£Un'equazione numerata non può essere inserita in una tabella.
@@ -1681,7 +1681,7 @@
 1680#£Devi inserire esattamente 3 angoli/lati, ma non solo 3 angoli. \nQuindi: \n1 lato + 2 angoli\n2 lati + 1 angolo (possibilmente 2 soluzioni)\n3 pagine
 1681#£Dove esattamente si desidera la risposta. Può influire sul tempo di calcolo.
 1682#£Nessun codice LaTeX trovato. Seleziona il codice o posiziona il cursore in un'equazione LaTeX (ad esempio {1} o {2}).
-1683#£{1} {2} non poteva essere letto da VBACAS ed è scritto come testo ({3}) nel documento LaTeX.
+1683#£{1} {2} non poteva essere letto da WordMat+ CAS ed è scritto come testo ({3}) nel documento LaTeX.
 1684#£La divergenza {1} richiede una funzione vettoriale. Il gradiente di {2} si scrive {3}
 1685#£Il rotore {1} richiede una funzione vettoriale con 2 o 3 coordinate
 1686#£{1} richiede che {2} abbia tante coordinate quante variabili
@@ -1856,6 +1856,43 @@
 1855#£produttoria
 1856#£WordMat+ rende possibile effettuare calcoli matematici in Word.\nWordMat è realizzato da Mikael Samsøe Sørensen, Nyborg Gymnasium, EDUAP 2009-{1}.
 1857#£Usa il CAS JavaScript (più veloce)
-1858#£Il CAS di WordMat+ è eseguito dal motore JavaScript QuickJS. Senza il segno di spunta calcola VBACAS.
+1858#£Il CAS di WordMat+ è eseguito dal motore JavaScript QuickJS. Senza il segno di spunta calcola WordMat+ CAS (VBA).
 1859#£CAS integrato: {1}
 1860#£Motore JavaScript: QuickJS, © Fabrice Bellard, Charlie Gordon e altri (licenza MIT)
+1861#£Mostra grafici, punti, vettori e statistica nel programma grafico di WordMat+. Non richiede Internet.
+1862#£Inserisci screenshot
+1863#£Apri il grafico in {1}
+1864#£GeoGebra CAS come riserva
+1865#£Quando WordMat+ non riesce a calcolarlo da solo, viene provato il CAS di GeoGebra. La spiegazione mostra allora (GeoGebra).
+1866#£La soluzione grafica può essere usata solo per una singola equazione o disequazione, ad es. x^2=2x+3.
+1867#£L'equazione non può essere risolta graficamente per {1} in GeoGebra quando contiene anche {2}.
+1868#£Alt+L risolve subito un'equazione con una variabile. Il pulsante e Alt+Shift+L mostrano sempre la finestra di dialogo.
+1869#£Non c'è nessuna equazione con un risultato prima del cursore.
+1870#£Inserisce il risultato dell'equazione precedente: alla fine dell'equazione al cursore, oppure come nuova equazione. Premi di nuovo subito dopo per il risultato precedente a quello.
+1871#£L'equazione non ha variabili rispetto a cui risolvere.
+1872#£Posiziona il cursore in un testo della pagina.
+1873#£Mostra sempre la finestra di dialogo in cui scegli la variabile, le definizioni temporanee e il metodo di risoluzione.
+1874#£{1} non è stato trovato. Installa di nuovo WordMat.
+1875#£MathMenu.dll di WordMat è una versione precedente senza JavaScript. Installa di nuovo WordMat.
+1876#£Non c'è una licenza WordMat+ attiva.\n\nWordMat+ per OneNote calcola con il CAS proprio di WordMat+, che richiede una licenza. Vedi www.wordmat.dk.
+1877#£GeoGebra (grafici e CAS) è utilizzato in base a un accordo tra Eduap e GeoGebra.
+1878#£Licenza WordMat+
+1879#£WordMat+ per Office richiede una licenza: la partnership della tua scuola con Eduap oppure un codice di attivazione, che ricevi quando acquisti WordMat+ sul sito web.
+1880#£Codice di attivazione:
+1881#£Attiva
+1882#£Il codice di attivazione deve essere di 20 lettere e cifre.
+1883#£Il codice di attivazione non è stato accettato. Forse è già stato usato su un altro computer, oppure il periodo di licenza è scaduto.
+1884#£WordMat+ è attivato fino al {1} incluso.
+1885#£WordMat+ attivato con codice di attivazione fino al {1} incluso
+1886#£La licenza di WordMat+ è scaduta. WordMat+ può ancora essere usato, ma queste funzioni non sono attive:{1}Il CAS di WordMat+. Si calcola con GeoGebra{1}WordMat+ grafico. I grafici vengono mostrati in GeoGebra{1}Inserimento di formule dal formulario{1}Regressione sinusoidale
+1887#£Il CAS di WordMat+ richiede una licenza attiva, e GeoGebra non è riuscito a calcolarlo.
+1888#£Tastiera su schermo
+1889#£WordMat+ appartiene a Eduap. © Eduap 2009-{1}. Tutti i diritti riservati.
+1890#£Grafici: JSXGraph, © Matthias Ehmann, Alfred Wassermann e altri (licenza MIT)
+1891#£WordMat+ rende possibile effettuare calcoli matematici in Word.\nWordMat+ è realizzato da Mikael Samsøe Sørensen, Nyborg Gymnasium, EDUAP 2009-{1}.
+1892#£GeoGebra (grafici e CAS) è utilizzato in base a un accordo di licenza e collaborazione tra Eduap e GeoGebra GmbH, www.geogebra.org.
+1893#£Testo piccolo
+1894#£Testo medio
+1895#£Testo grande
+1896#£Spazio come separatore delle migliaia
+1897#£I numeri nei risultati sono scritti con uno spazio tra le migliaia, ad es. 12 345 678. I numeri digitati con spazi vengono sempre compresi.

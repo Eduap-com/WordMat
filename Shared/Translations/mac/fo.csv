@@ -1293,11 +1293,11 @@
 1292#£Javnan hevi ongar loysnir ’ ‡setingarsettinum {1}
 1293#£Javnan hevi ongar loysnir ’ {2} fyri variabla {1}
 1294#£Skriva {1}x aftan ‡ œttrykkini ’ integralinum (t.d. {2}x^2 {1}x)
-1295#£Javnan inniheldur eina bygging, sum VBACAS enn ikki kann rokna: \n\n      {1}
+1295#£Javnan inniheldur eina bygging, sum WordMat+ CAS enn ikki kann rokna: \n\n      {1}
 1296#£Skriva summuna vi k=a nianfyri og b omanfyri karakterin (t.d. k=1 og nou)
-1297#£Javnan inniheldur ein aksent, sum VBACAS enn ikki kann rokna: \n\n      {1}
-1298#£J¿vnan inniheldur eina bygging, sum VBACAS enn ikki kann rokna œt (ein fleirraa javnu-r¿): \n\n      {1}
-1299#£Javnan inniheldur eina bygging, sum VBACAS enn ikki kann rokna œt (t.d. summa, integral, limit, matriks ella aksent): \n\n      {1}
+1297#£Javnan inniheldur ein aksent, sum WordMat+ CAS enn ikki kann rokna: \n\n      {1}
+1298#£J¿vnan inniheldur eina bygging, sum WordMat+ CAS enn ikki kann rokna œt (ein fleirraa javnu-r¿): \n\n      {1}
+1299#£Javnan inniheldur eina bygging, sum WordMat+ CAS enn ikki kann rokna œt (t.d. summa, integral, limit, matriks ella aksent): \n\n      {1}
 1300#£Skriva {1}x {1}y aftan‡ œttrykkinum ’ tv’integralinum (t.d. {2}xáy {1}x {1}y)
 1301#£Integrali m‡ hava {1} differentialar (t.d. {2}x {2}y)
 1302#£Javnan tykist at fevna um:
@@ -1415,7 +1415,7 @@
 1414#£Faculty er definera bert fyri heilt¿l
 1415#£Faculty er bert ‡sett fyri t¿l >= 0
 1416#£Tali er ov st—rt fyri l¾rarar
-1417#£Tali er ov st—rt - VBACAS kann ikki rokna f¿rleikan av t¿lum yvir 170 sum desimalt¿l
+1417#£Tali er ov st—rt - WordMat+ CAS kann ikki rokna f¿rleikan av t¿lum yvir 170 sum desimalt¿l
 1418#£desolve m‡ hava eina differentialjavnu, t.d. desolve(y'=2y)
 1419#£Differentialjavnan m‡ vera ein javna, t.d. y'=2y
 1420#£Argumenti {1} ’ uppl¿sing verur ikki skilt
@@ -1455,8 +1455,8 @@
 1454#£Vel j¿vnirnar at strika variablar œr.
 1455#£Vel minst tv¾r javnur fyri at strika broytur (t.d. x=2t+1 og y=t^2).
 1456#£Set kursorin ’ differentialjavnuna, sum skal loysast.
-1457#£Ta er eingin virkin WordMat+ licens. \n\nWordMat+ kann framvegis ntast, men hesar funkti—nir eru ikki virknar: {1}WordMat+'s egna CAS (VBACAS). Maxima ella GeoGe{1}bra grafar vera taldir ’ GeoGebra-vindeyganum hj‡ WordMat. Teir vera v’stir ’ vafranum{1}Innseting av formulum œr formulusavninum{1}Sinus regressi—n{1}Tillaga valmyndina\n\nTrst OK fyri at fara til www.wordmat.dk
-1458#£Ta er eingin virkin WordMat+ licens, so WordMat+'s egna CAS (VBACAS) kann ikki ntast, og hv¿rki Maxima ella GeoGebra kunnu ntast ‡ hesi teldu. Vel eina av teimum undir Settings, installera WordMat vi Maxima, ella endurnggja licensina ‡ www.wordmat.dk.
+1457#£Ta er eingin virkin WordMat+ licens. \n\nWordMat+ kann framvegis ntast, men hesar funkti—nir eru ikki virknar: {1}WordMat+'s egna CAS (WordMat+ CAS). Maxima ella GeoGe{1}bra grafar vera taldir ’ GeoGebra-vindeyganum hj‡ WordMat. Teir vera v’stir ’ vafranum{1}Innseting av formulum œr formulusavninum{1}Sinus regressi—n{1}Tillaga valmyndina\n\nTrst OK fyri at fara til www.wordmat.dk
+1458#£Ta er eingin virkin WordMat+ licens, so WordMat+'s egna CAS (WordMat+ CAS) kann ikki ntast, og hv¿rki Maxima ella GeoGebra kunnu ntast ‡ hesi teldu. Vel eina av teimum undir Settings, installera WordMat vi Maxima, ella endurnggja licensina ‡ www.wordmat.dk.
 1459#£Maxima er ikki partur av hesi œtg‡vuni av WordMat+
 1460#£Javnan er longu nummara.
 1461#£Ein nummara javna kann ikki setast inn ’ eina talvu.
@@ -1681,7 +1681,7 @@
 1680#£Tœ m‡st skriva inn jœst 3 vinklar/s’ur, men ikki bara 3 vinklar. \nSo: \n1 s’a + 2 vinklar\n2 s’ur + 1 vinkul (kanska 2 loysnir)\n3 s’ur
 1681#£Har jœst svari er ynskt. Kann ‡virka œtreikningart’ina.
 1682#£Einki LaTeX-koda funnin. Vel k—an ella set kursorin ’ eina LaTeX-javnu (t.d. {1} ella {2}).
-1683#£{1} {2} kundi ikki lesast av VBACAS og er skriva sum tekstur ({3}) ’ LaTeX-skjalinum.
+1683#£{1} {2} kundi ikki lesast av WordMat+ CAS og er skriva sum tekstur ({3}) ’ LaTeX-skjalinum.
 1684#£Divergensurin {1} krevur eina vektorfunkti—n. Gradienturin hj‡ {2} verur skrivaur {3}
 1685#£Rotati—nin (curl) {1} krevur eina vektorfunkti—n vi 2 ella 3 koordinatum
 1686#£{1} krevur, at {2} hevur l’ka n—gvar koordinatar sum variablar
@@ -1856,6 +1856,43 @@
 1855#£produkt
 1856#£WordMat+ ger ta m¿guligt at gera matematiskar œtreikningar ’ Word.\nWordMat er framleitt av Mikael Sams¿e S¿rensen, Nyborg Gymnasium, EDUAP 2009-{1}.
 1857#£Brœka JavaScript-CAS (skj—tari)
-1858#£CAS hj‡ WordMat+ verur koyrt av JavaScript-motorinum QuickJS. Uttan flugubeini roknar VBACAS.
+1858#£CAS hj‡ WordMat+ verur koyrt av JavaScript-motorinum QuickJS. Uttan flugubeini roknar WordMat+ CAS (VBA).
 1859#£Innbygt CAS: {1}
 1860#£JavaScript-motorur: QuickJS, © Fabrice Bellard, Charlie Gordon o.o. (MIT-loyvi)
+1861#£V’sir grafar, punkt, vektorar og hagfr¿i ’ egna grafforritinum hj‡ WordMat+. Krevur ikki internet.
+1862#£Set sk’ggjamynd inn
+1863#£Lat grafin upp ’ {1}
+1864#£GeoGebra CAS sum eyka
+1865#£T‡ WordMat+ ikki sj‡lvt kann rokna ta, verur CAS hj‡ GeoGebra roynt. Fr‡greiingin v’sir t‡ (GeoGebra).
+1866#£Grafisk loysn kann bert ntast til eina einstaka l’kning ella —l’kning, t.d. x^2=2x+3.
+1867#£L’kningin kann ikki loysast grafiskt fyri {1} ’ GeoGebra, t‡ hon eisini inniheldur {2}.
+1868#£Alt+L loysir beinanvegin eina l’kning vi einari variabul. Knappurin og Alt+Shift+L v’sa alt’ samskiftisrœtin.
+1869#£Ta er eingin l’kning vi einum œrsliti framman fyri mark¿rin.
+1870#£Setur œrsliti av undanfarnu l’kningini inn: s’st ’ l’kningini vi mark¿rin, ella sum eina nggja l’kning. Trst aftur beint aftan‡ fyri œrsliti undan t’.
+1871#£L’kningin hevur ongar variablar at loysa fyri.
+1872#£Set mark¿rin ’ ein tekst ‡ s’uni.
+1873#£V’sir alt’ samskiftisrœtin, har tœ velur variabul, fyribils allsingar og loysnarh‡tt.
+1874#£{1} var ikki funnin. Innlegg WordMat av nggjum.
+1875#£MathMenu.dll hj‡ WordMat er ein eldri œtg‡va uttan JavaScript. Innlegg WordMat av nggjum.
+1876#£Ta er einki virki WordMat+ loyvi.\n\nWordMat+ til OneNote roknar vi egna CAS hj‡ WordMat+, sum krevur eitt loyvi. S’ www.wordmat.dk.
+1877#£GeoGebra (grafar og CAS) verur brœkt eftir avtalu millum Eduap og GeoGebra.
+1878#£WordMat+ loyvi
+1879#£WordMat+ til Office krevur eitt loyvi: samstarv skœla t’ns vi Eduap, ella ein virkjanarkoda, sum tœ f¾rt, t‡ i tœ keypir WordMat+ ‡ heimas’uni.
+1880#£Virkjanarkoda:
+1881#£Virkja
+1882#£Virkjanarkodan skal vera 20 b—kstavir og t¿l.
+1883#£Virkjanarkodan var ikki g—tikin. Kanska er hon longu brœkt ‡ eini arari teldu, ella er loyvist’arskeii œtgingi.
+1884#£WordMat+ er virkja til og vi {1}.
+1885#£WordMat+ virkja vi virkjanarkodu til og vi {1}
+1886#£Loyvi til WordMat+ er œtgingi. WordMat+ kann framvegis brœkast, men hesar funkti—nir eru ikki virknar:{1}WordMat+'s egna CAS. Rokna verur vi GeoGebra{1}WordMat+ graf. Grafarnir vera v’stir ’ GeoGebra{1}Innseting av formlum œr formilsavninum{1}Sinusregressi—n
+1887#£WordMat+'s egna CAS krevur eitt virki loyvi, og GeoGebra kundi ikki rokna ta.
+1888#£Sk’ggjaknappabor
+1889#£WordMat+ er ogn hj‡ Eduap. © Eduap 2009-{1}. ¯ll r¾ttindi tilskila.
+1890#£Grafar: JSXGraph, © Matthias Ehmann, Alfred Wassermann o.o. (MIT-loyvi)
+1891#£WordMat+ ger ta m¿guligt at gera matematiskar œtreikningar ’ Word.\nWordMat+ er gj¿rt av Mikael Sams¿e S¿rensen, Nyborg Gymnasium, EDUAP 2009-{1}.
+1892#£GeoGebra (grafar og CAS) verur brœkt eftir loyvis- og samstarvsavtalu millum Eduap og GeoGebra GmbH, www.geogebra.org.
+1893#£L’til skrift
+1894#£Mial skrift
+1895#£St—r skrift
+1896#£Millumrœm sum tœsundskil
+1897#£T¿l ’ œrslitum vera skriva vi millumrœmi millum tœsundini, t.d. 12 345 678. T¿l, sum eru skriva vi millumrœmi, vera alt’ skilt.

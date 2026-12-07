@@ -1293,11 +1293,11 @@
 1292#£Die Gleichung hatte keine Lösungen in der Definitionsmenge {1}
 1293#£Die Gleichung hatte keine Lösungen in {2} für die Variable {1}
 1294#£Schreibe {1}x nach dem Ausdruck im Integral (z. B. {2}x^2 {1}x)
-1295#£Die Gleichung enthält eine Struktur, die VBACAS noch nicht berechnen kann: \n\n      {1}
+1295#£Die Gleichung enthält eine Struktur, die WordMat+ CAS noch nicht berechnen kann: \n\n      {1}
 1296#£Schreiben Sie die Summe mit k=a unten und b über dem Charakter (z. B. k=1 und n)
-1297#£Die Gleichung enthält einen Akzent, den VBACAS noch nicht berechnen kann: \n\n      {1}
-1298#£Die Gleichung enthält eine Struktur, die VBACAS noch nicht berechnen kann (ein mehrzeiliges Gleichungsarray): \n\n      {1}
-1299#£Die Gleichung enthält eine Struktur, die VBACAS noch nicht berechnen kann (z. B. Summe, Integral, Grenzwert, Matrix oder Akzent): \n\n      {1}
+1297#£Die Gleichung enthält einen Akzent, den WordMat+ CAS noch nicht berechnen kann: \n\n      {1}
+1298#£Die Gleichung enthält eine Struktur, die WordMat+ CAS noch nicht berechnen kann (ein mehrzeiliges Gleichungsarray): \n\n      {1}
+1299#£Die Gleichung enthält eine Struktur, die WordMat+ CAS noch nicht berechnen kann (z. B. Summe, Integral, Grenzwert, Matrix oder Akzent): \n\n      {1}
 1300#£Schreibe {1}x {1}y nach dem Ausdruck im Doppelintegral (z. B. {2}x·y {1}x {1}y)
 1301#£Das Integral muss {1} Differentiale haben (z. B. {2}x {2}y)
 1302#£Die Gleichung scheint Folgendes zu umfassen:
@@ -1415,7 +1415,7 @@
 1414#£Fakultät ist nur für ganze Zahlen definiert
 1415#£Fakultät ist nur für Zahlen >= 0 definiert
 1416#£Die Zahl ist zu groß für Dozenten
-1417#£Die Zahl ist zu groß - VBACAS kann die Fakultät der Zahlen über 170 nicht als Dezimalzahlen berechnen
+1417#£Die Zahl ist zu groß - WordMat+ CAS kann die Fakultät der Zahlen über 170 nicht als Dezimalzahlen berechnen
 1418#£desolve muss eine Differentialgleichung haben, z. B. desolve(y'=2y)
 1419#£Die Differentialgleichung muss eine Gleichung sein, z. B. y'=2y
 1420#£Das Argument {1} in der Auflösung wird nicht verstanden
@@ -1455,8 +1455,8 @@
 1454#£Wähle die Gleichungen aus, aus denen Variablen ausgeschlossen werden sollen.
 1455#£Wählen Sie mindestens zwei Gleichungen aus, um Variablen zu eliminieren (z. B. x=2t+1 und y=t^2).
 1456#£Platziere den Cursor in die zu lösende Differentialgleichung.
-1457#£Es gibt keine aktive WordMat+-Lizenz. \n\nWordMat+ kann weiterhin verwendet werden, aber diese Funktionen sind nicht aktiv: {1}WordMat+s eigenes CAS (VBACAS). Maxima- oder GeoGe{1}bra-Graphen werden im GeoGebra-Fenster von WordMat gezählt. Sie werden im Browser angezeigt{1}Formeln aus der Formelsammlung einfügen{1}Sinusregression{1}Anpassen-Menü\n\nKlicken Sie auf OK, um zu www.wordmat.dk
-1458#£Es gibt keine aktive WordMat+-Lizenz, daher kann das eigene CAS (VBACAS) von WordMat+ nicht verwendet werden, und weder Maxima noch GeoGebra können auf diesem Computer verwendet werden. Wählen Sie eines davon unter Einstellungen, installieren Sie WordMat mit Maxima oder erneuern Sie die Lizenz auf www.wordmat.dk.
+1457#£Es gibt keine aktive WordMat+-Lizenz. \n\nWordMat+ kann weiterhin verwendet werden, aber diese Funktionen sind nicht aktiv: {1}WordMat+s eigenes CAS (WordMat+ CAS). Maxima- oder GeoGe{1}bra-Graphen werden im GeoGebra-Fenster von WordMat gezählt. Sie werden im Browser angezeigt{1}Formeln aus der Formelsammlung einfügen{1}Sinusregression{1}Anpassen-Menü\n\nKlicken Sie auf OK, um zu www.wordmat.dk
+1458#£Es gibt keine aktive WordMat+-Lizenz, daher kann das eigene CAS (WordMat+ CAS) von WordMat+ nicht verwendet werden, und weder Maxima noch GeoGebra können auf diesem Computer verwendet werden. Wählen Sie eines davon unter Einstellungen, installieren Sie WordMat mit Maxima oder erneuern Sie die Lizenz auf www.wordmat.dk.
 1459#£Maxima ist nicht Teil dieser Version von WordMat+
 1460#£Die Gleichung ist bereits nummeriert.
 1461#£Eine nummerierte Gleichung kann nicht in eine Tabelle eingefügt werden.
@@ -1681,7 +1681,7 @@
 1680#£Du musst genau 3 Winkel/Seiten eingeben, aber nicht nur 3 Winkel. \nAlso: \n1 Seite + 2 Winkel\n2 Seiten + 1 Winkel (möglicherweise 2 Lösungen)\n3 Seiten
 1681#£Wo genau die Antwort gewünscht ist. Kann die Berechnungszeit beeinflussen.
 1682#£Kein LaTeX-Code gefunden. Wählen Sie den Code aus oder platzieren Sie den Cursor in einer LaTeX-Gleichung (z. B. {1} oder {2}).
-1683#£{1} {2} konnte von VBACAS nicht gelesen werden und ist als Text ({3}) im LaTeX-Dokument geschrieben.
+1683#£{1} {2} konnte von WordMat+ CAS nicht gelesen werden und ist als Text ({3}) im LaTeX-Dokument geschrieben.
 1684#£Die Divergenz {1} erfordert eine Vektorfunktion. Der Gradient von {2} wird {3} geschrieben
 1685#£Die Rotation {1} erfordert eine Vektorfunktion mit 2 oder 3 Koordinaten
 1686#£{1} erfordert, dass {2} ebenso viele Koordinaten wie Variablen hat
@@ -1856,6 +1856,43 @@
 1855#£Produkt
 1856#£WordMat+ ermöglicht es, mathematische Berechnungen in Word durchzuführen.\nWordMat wird von Mikael Samsøe Sørensen, Nyborg Gymnasium, EDUAP 2009-{1} hergestellt.
 1857#£JavaScript-CAS verwenden (schneller)
-1858#£Das CAS von WordMat+ wird von der JavaScript-Engine QuickJS ausgeführt. Ohne Häkchen rechnet VBACAS.
+1858#£Das CAS von WordMat+ wird von der JavaScript-Engine QuickJS ausgeführt. Ohne Häkchen rechnet WordMat+ CAS (VBA).
 1859#£Integriertes CAS: {1}
 1860#£JavaScript-Engine: QuickJS, © Fabrice Bellard, Charlie Gordon u. a. (MIT-Lizenz)
+1861#£Zeigt Graphen, Punkte, Vektoren und Statistik im eigenen Grafikprogramm von WordMat+. Benötigt kein Internet.
+1862#£Screenshot einfügen
+1863#£Graph in {1} öffnen
+1864#£GeoGebra CAS als Reserve
+1865#£Wenn WordMat+ es nicht selbst berechnen kann, wird das CAS von GeoGebra versucht. Die Erklärung zeigt dann (GeoGebra).
+1866#£Die grafische Lösung kann nur für eine einzelne Gleichung oder Ungleichung verwendet werden, z. B. x^2=2x+3.
+1867#£Die Gleichung kann in GeoGebra nicht grafisch nach {1} gelöst werden, wenn sie auch {2} enthält.
+1868#£Alt+L löst eine Gleichung mit einer Variablen sofort. Die Schaltfläche und Alt+Shift+L zeigen immer den Dialog.
+1869#£Vor dem Cursor gibt es keine Gleichung mit einem Ergebnis.
+1870#£Fügt das Ergebnis der vorherigen Gleichung ein: am Ende der Gleichung am Cursor oder als neue Gleichung. Gleich danach erneut drücken, um das Ergebnis davor zu erhalten.
+1871#£Die Gleichung hat keine Variablen, nach denen aufgelöst werden kann.
+1872#£Setzen Sie den Cursor in einen Text auf der Seite.
+1873#£Zeigt immer den Dialog an, in dem Sie die Variable, temporäre Definitionen und die Lösungsmethode wählen.
+1874#£{1} wurde nicht gefunden. Installieren Sie WordMat erneut.
+1875#£MathMenu.dll von WordMat ist eine ältere Version ohne JavaScript. Installieren Sie WordMat erneut.
+1876#£Es gibt keine aktive WordMat+-Lizenz.\n\nWordMat+ für OneNote rechnet mit dem eigenen CAS von WordMat+, das eine Lizenz erfordert. Siehe www.wordmat.dk.
+1877#£GeoGebra (Graphen und CAS) wird nach einer Vereinbarung zwischen Eduap und GeoGebra verwendet.
+1878#£WordMat+-Lizenz
+1879#£WordMat+ für Office benötigt eine Lizenz: die Partnerschaft deiner Schule mit Eduap oder einen Aktivierungscode, den du beim Kauf von WordMat+ auf der Website erhältst.
+1880#£Aktivierungscode:
+1881#£Aktivieren
+1882#£Der Aktivierungscode muss aus 20 Buchstaben und Ziffern bestehen.
+1883#£Der Aktivierungscode wurde nicht akzeptiert. Vielleicht wurde er bereits auf einem anderen Computer verwendet, oder die Lizenzzeit ist abgelaufen.
+1884#£WordMat+ ist bis einschließlich {1} aktiviert.
+1885#£WordMat+ mit Aktivierungscode aktiviert bis einschließlich {1}
+1886#£Die WordMat+-Lizenz ist abgelaufen. WordMat+ kann weiterhin verwendet werden, aber diese Funktionen sind nicht aktiv:{1}Das eigene CAS von WordMat+. Es wird mit GeoGebra gerechnet{1}WordMat+ Graph. Die Graphen werden in GeoGebra angezeigt{1}Einfügen von Formeln aus der Formelsammlung{1}Sinusregression
+1887#£Das eigene CAS von WordMat+ benötigt eine aktive Lizenz, und GeoGebra konnte es nicht berechnen.
+1888#£Bildschirmtastatur
+1889#£WordMat+ gehört Eduap. © Eduap 2009-{1}. Alle Rechte vorbehalten.
+1890#£Graphen: JSXGraph, © Matthias Ehmann, Alfred Wassermann u. a. (MIT-Lizenz)
+1891#£WordMat+ ermöglicht es, mathematische Berechnungen in Word durchzuführen.\nWordMat+ wird von Mikael Samsøe Sørensen, Nyborg Gymnasium, EDUAP 2009-{1} entwickelt.
+1892#£GeoGebra (Graphen und CAS) wird auf Grundlage einer Lizenz- und Kooperationsvereinbarung zwischen Eduap und der GeoGebra GmbH verwendet, www.geogebra.org.
+1893#£Kleine Schrift
+1894#£Mittlere Schrift
+1895#£Große Schrift
+1896#£Leerzeichen als Tausendertrennzeichen
+1897#£Zahlen in Ergebnissen werden mit einem Leerzeichen zwischen den Tausendern geschrieben, z. B. 12 345 678. Mit Leerzeichen eingegebene Zahlen werden immer verstanden.

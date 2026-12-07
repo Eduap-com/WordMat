@@ -1293,11 +1293,11 @@
 1292#£R—wnanie nie zawieralo rozwiazan w zbiorze definicyjnym {1}
 1293#£R—wnanie nie zawieralo rozwiazan {2} dla zmiennych {1}
 1294#£Zapisz {1}x po wyrazeniu w calce (np. {2}x^2 {1}x)
-1295#£R—wnanie zawiera strukture, kt—rej VBACAS jeszcze nie potrafi obliczyc: \n\n      {1}
+1295#£R—wnanie zawiera strukture, kt—rej WordMat+ CAS jeszcze nie potrafi obliczyc: \n\n      {1}
 1296#£Sume zapisz z k=a ponizej i b nad znakiem (np. k=1 i n)
-1297#£R—wnanie zawiera akcent, kt—rego VBACAS nie potrafi jeszcze obliczyc: \n\n      {1}
-1298#£R—wnanie zawiera strukture, kt—rej VBACAS jeszcze nie potrafi obliczyc (wielowierszowa tablica r—wnan): \n\n      {1}
-1299#£R—wnanie zawiera strukture, kt—rej VBACAS nie potrafi jeszcze obliczyc (np. suma, calka, granica, macierz lub akcent): \n\n      {1}
+1297#£R—wnanie zawiera akcent, kt—rego WordMat+ CAS nie potrafi jeszcze obliczyc: \n\n      {1}
+1298#£R—wnanie zawiera strukture, kt—rej WordMat+ CAS jeszcze nie potrafi obliczyc (wielowierszowa tablica r—wnan): \n\n      {1}
+1299#£R—wnanie zawiera strukture, kt—rej WordMat+ CAS nie potrafi jeszcze obliczyc (np. suma, calka, granica, macierz lub akcent): \n\n      {1}
 1300#£Zapisz {1}x {1}y po wyrazeniu w podw—jnej calce (np. {2}xáy {1}x {1}y)
 1301#£Calka musi miec {1} r—zniczki (np. {2}x {2}y)
 1302#£R—wnanie wydaje sie obejmowac:
@@ -1415,7 +1415,7 @@
 1414#£Kadry sa definiowane wylacznie dla liczb calkowitych
 1415#£Kadry sa definiowane tylko dla liczb >= 0
 1416#£Liczba ta jest zbyt duza dla kadry
-1417#£Liczba ta jest zbyt duza - VBACAS nie potrafi obliczyc liczby powyzej 170 jako liczby dziesietne
+1417#£Liczba ta jest zbyt duza - WordMat+ CAS nie potrafi obliczyc liczby powyzej 170 jako liczby dziesietne
 1418#£desolve musi miec r—wnanie r—zniczkowe, np. desolve(y'=2y)
 1419#£R—wnanie r—zniczkowe musi byc r—wnaniem, np. y'=2y
 1420#£Argument {1} w desolve nie jest rozumiany
@@ -1455,8 +1455,8 @@
 1454#£Wybierz r—wnania, z kt—rych eliminujesz zmienne.
 1455#£Wybierz co najmniej dwa r—wnania, aby wyeliminowac zmienne (np. x=2t+1 i y=t^2).
 1456#£Umiesc kursor w r—wnaniu r—zniczkowym, kt—re ma byc rozwiazane.
-1457#£Nie ma aktywnej licencji WordMat+. \n\nWordMat+ nadal moze byc uzywany, ale te funkcje nie sa aktywne: {1}WordMat+ wlasny CAS (VBACAS). Grafy Maxima lub GeoGe{1}bra sa liczone w oknie GeoGebra WordMat. Sa wyswietlane w przegladarce{1} Wstawianie wzor—w z kolekcji wzor—w{1}Regresja sinusowa{1}Menu personalizacji\n\nKliknij OK, aby przejsc do www.wordmat.dk
-1458#£Nie ma aktywnej licencji WordMat+, wiec nie mozna uzywac wlasnego CAS (VBACAS) WordMat+, ani Maxima, ani GeoGebra na tym komputerze. Wybierz jedna z nich w Ustawieniach, zainstaluj WordMat z Maxima lub odnow licencje na www.wordmat.dk.
+1457#£Nie ma aktywnej licencji WordMat+. \n\nWordMat+ nadal moze byc uzywany, ale te funkcje nie sa aktywne: {1}WordMat+ wlasny CAS (WordMat+ CAS). Grafy Maxima lub GeoGe{1}bra sa liczone w oknie GeoGebra WordMat. Sa wyswietlane w przegladarce{1} Wstawianie wzor—w z kolekcji wzor—w{1}Regresja sinusowa{1}Menu personalizacji\n\nKliknij OK, aby przejsc do www.wordmat.dk
+1458#£Nie ma aktywnej licencji WordMat+, wiec nie mozna uzywac wlasnego CAS (WordMat+ CAS) WordMat+, ani Maxima, ani GeoGebra na tym komputerze. Wybierz jedna z nich w Ustawieniach, zainstaluj WordMat z Maxima lub odnow licencje na www.wordmat.dk.
 1459#£Maxima nie jest czescia tej wersji WordMat+
 1460#£R—wnanie jest juz ponumerowane.
 1461#£R—wnania numerowanego nie mozna wstawic do tabeli.
@@ -1681,7 +1681,7 @@
 1680#£Musisz wpisac dokladnie 3 katy/boki, ale nie tylko 3. \nWiec: \n1 bok + 2 katy\n2 boki + 1 kat (mozliwe 2 rozwiazania)\n3 strony
 1681#£Dokladnie tam, gdzie odpowiedz jest pozadana. Moze wplywac na czas obliczen.
 1682#£Nie znaleziono kodu LaTeX. Wybierz kod lub umiesc kursor w r—wnaniu LaTeX (np. {1} lub {2}).
-1683#£{1} {2} nie moze byc odczytany przez VBACAS i jest zapisywany jako tekst ({3}) w dokumencie LaTeX.
+1683#£{1} {2} nie moze byc odczytany przez WordMat+ CAS i jest zapisywany jako tekst ({3}) w dokumencie LaTeX.
 1684#£Dywergencja {1} wymaga funkcji wektorowej. Gradient {2} zapisuje sie jako {3}
 1685#£Rotacja {1} wymaga funkcji wektorowej o 2 lub 3 wsp—lrzednych
 1686#£{1} wymaga, aby {2} miala tyle samo wsp—lrzednych co zmiennych
@@ -1856,6 +1856,43 @@
 1855#£iloczyn
 1856#£WordMat+ umozliwia wykonywanie obliczen matematycznych w Wordzie.\nWordMat zostal stworzony przez Mikaela Sams¿e S¿rensena, Nyborg Gymnasium, EDUAP 2009-{1}.
 1857#£Uzyj CAS w JavaScript (szybszy)
-1858#£CAS programu WordMat+ jest uruchamiany przez silnik JavaScript QuickJS. Bez zaznaczenia oblicza VBACAS.
+1858#£CAS programu WordMat+ jest uruchamiany przez silnik JavaScript QuickJS. Bez zaznaczenia oblicza WordMat+ CAS (VBA).
 1859#£Wbudowany CAS: {1}
 1860#£Silnik JavaScript: QuickJS, © Fabrice Bellard, Charlie Gordon i inni (licencja MIT)
+1861#£Pokazuje wykresy, punkty, wektory i statystyke we wlasnym programie graficznym WordMat+. Nie wymaga internetu.
+1862#£Wstaw zrzut ekranu
+1863#£Otw—rz wykres w {1}
+1864#£GeoGebra CAS jako rezerwa
+1865#£Gdy WordMat+ nie potrafi tego sam obliczyc, pr—bowany jest CAS GeoGebry. Wyjasnienie pokazuje wtedy (GeoGebra).
+1866#£Rozwiazanie graficzne mozna zastosowac tylko do jednego r—wnania lub nier—wnosci, np. x^2=2x+3.
+1867#£R—wnania nie mozna rozwiazac graficznie wzgledem {1} w GeoGebrze, gdy zawiera ono takze {2}.
+1868#£Alt+L od razu rozwiazuje r—wnanie z jedna zmienna. Przycisk i Alt+Shift+L zawsze pokazuja okno dialogowe.
+1869#£Przed kursorem nie ma r—wnania z wynikiem.
+1870#£Wstawia wynik poprzedniego r—wnania: na koncu r—wnania przy kursorze lub jako nowe r—wnanie. Nacisnij ponownie zaraz potem, aby wstawic wczesniejszy wynik.
+1871#£R—wnanie nie ma zmiennych, wzgledem kt—rych mozna je rozwiazac.
+1872#£Umiesc kursor w tekscie na stronie.
+1873#£Zawsze pokazuje okno dialogowe, w kt—rym wybierasz zmienna, tymczasowe definicje i metode rozwiazywania.
+1874#£Nie znaleziono pliku {1}. Zainstaluj WordMat ponownie.
+1875#£Plik MathMenu.dll programu WordMat jest starsza wersja bez JavaScriptu. Zainstaluj WordMat ponownie.
+1876#£Brak aktywnej licencji WordMat+.\n\nWordMat+ dla OneNote oblicza za pomoca wlasnego systemu CAS programu WordMat+, kt—ry wymaga licencji. Zobacz www.wordmat.dk.
+1877#£GeoGebra (wykresy i CAS) jest uzywana na podstawie umowy miedzy Eduap a GeoGebra.
+1878#£Licencja WordMat+
+1879#£WordMat+ dla Office wymaga licencji: partnerstwa Twojej szkoly z Eduap lub kodu aktywacyjnego, kt—ry otrzymujesz przy zakupie WordMat+ na stronie internetowej.
+1880#£Kod aktywacyjny:
+1881#£Aktywuj
+1882#£Kod aktywacyjny musi miec 20 liter i cyfr.
+1883#£Kod aktywacyjny nie zostal zaakceptowany. Byc moze zostal juz uzyty na innym komputerze lub okres licencji wygasl.
+1884#£WordMat+ jest aktywowany do {1} wlacznie.
+1885#£WordMat+ aktywowany kodem aktywacyjnym do {1} wlacznie
+1886#£Licencja WordMat+ wygasla. WordMat+ nadal mozna uzywac, ale te funkcje nie sa aktywne:{1}Wlasny CAS WordMat+. Obliczenia wykonuje GeoGebra{1}WordMat+ wykres. Wykresy sa pokazywane w GeoGebrze{1}Wstawianie wzor—w ze zbioru wzor—w{1}Regresja sinusoidalna
+1887#£Wlasny CAS WordMat+ wymaga aktywnej licencji, a GeoGebra nie mogla tego obliczyc.
+1888#£Klawiatura ekranowa
+1889#£WordMat+ nalezy do Eduap. © Eduap 2009-{1}. Wszelkie prawa zastrzezone.
+1890#£Wykresy: JSXGraph, © Matthias Ehmann, Alfred Wassermann i inni (licencja MIT)
+1891#£WordMat+ umozliwia wykonywanie obliczen matematycznych w Wordzie.\nWordMat+ zostal stworzony przez Mikaela Sams¿e S¿rensena, Nyborg Gymnasium, EDUAP 2009-{1}.
+1892#£GeoGebra (wykresy i CAS) jest uzywana na podstawie umowy licencyjnej i umowy o wsp—lpracy miedzy Eduap a GeoGebra GmbH, www.geogebra.org.
+1893#£Maly tekst
+1894#£Sredni tekst
+1895#£Duzy tekst
+1896#£Spacja jako separator tysiecy
+1897#£Liczby w wynikach sa zapisywane ze spacja miedzy tysiacami, np. 12 345 678. Liczby wpisane ze spacjami sa zawsze rozumiane.

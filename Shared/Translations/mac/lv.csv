@@ -1293,11 +1293,11 @@
 1292#£Vienadojumam definicijas kopa nebija risinajumu {1}
 1293#£Vienadojumam nebija risinajumu {2} mainigajiem {1}
 1294#£Pieraksti {1}x pec izteiksmes integrali (piemeram, {2}x^2 {1}x)
-1295#£Vienadojuma ir struktura, ko VBACAS vel nevar aprekinat: \n\n      {1}
+1295#£Vienadojuma ir struktura, ko WordMat+ CAS vel nevar aprekinat: \n\n      {1}
 1296#£Uzrakstit summu ar k=a zem rakstzimes un b virs rakstzimes (piemeram, k=1 un n)
-1297#£Vienadojuma ir akcents, ko VBACAS vel nevar aprekinat: \n\n      {1}
-1298#£Vienadojuma ir struktura, ko VBACAS vel nevar aprekinat (daudzrindu vienadojumu masivs): \n\n      {1}
-1299#£Vienadojuma ir struktura, ko VBACAS vel nevar aprekinat (piemeram, summa, integralis, robeza, matrica vai akcents): \n\n      {1}
+1297#£Vienadojuma ir akcents, ko WordMat+ CAS vel nevar aprekinat: \n\n      {1}
+1298#£Vienadojuma ir struktura, ko WordMat+ CAS vel nevar aprekinat (daudzrindu vienadojumu masivs): \n\n      {1}
+1299#£Vienadojuma ir struktura, ko WordMat+ CAS vel nevar aprekinat (piemeram, summa, integralis, robeza, matrica vai akcents): \n\n      {1}
 1300#£Pieraksti {1}x {1}y pec izteiksmes dubultintegrali (piemeram, {2}xáy {1}x {1}y)
 1301#£Integralim jabut {1} diferencialiem (piemeram, {2}x {2}y)
 1302#£Vienadojums skiet ietver:
@@ -1415,7 +1415,7 @@
 1414#£Fakultate tiek defineta tikai veseliem skaitliem
 1415#£Fakultate tiek defineta tikai skaitliem >= 0
 1416#£Sis skaits ir parak liels macibspekiem
-1417#£Skaitlis ir parak liels - VBACAS nevar aprekinat skaitli virs 170 ka decimaldalu
+1417#£Skaitlis ir parak liels - WordMat+ CAS nevar aprekinat skaitli virs 170 ka decimaldalu
 1418#£desolve jabut diferencialvienadojumam, piemeram, desolve(y'=2y)
 1419#£Diferencialvienadojumam jabut vienadojumam, piemeram, y'=2y
 1420#£Arguments, kas {1} izskiduma, nav saprotams
@@ -1455,8 +1455,8 @@
 1454#£Izvelieties vienadojumus, no kuriem izslegt mainigos.
 1455#£Izvelieties vismaz divus vienadojumus, lai izslegtu mainigos (piemeram, x=2t+1 un y=t^2).
 1456#£Novietojiet kursoru atrisinamaja diferencialvienadojuma.
-1457#£Nav aktivas WordMat+ licences. \n\nWordMat+ joprojam var izmantot, tacu sis funkcijas nav aktivas: {1}WordMat+ pasa CAS (VBACAS). Maxima vai GeoGe{1}bra grafiki tiek skaititi WordMat GeoGebra loga. Tie tiek atteloti parlukprogramma{1}Formulu ievietosana no formulu kolekcijas{1}Sinusa regresija{1}Pielagot izvelni\n\nNoklikskiniet uz OK, lai dotos uz www.wordmat.dk
-1458#£Nav aktivas WordMat+ licences, tapec WordMat+ pasa CAS (VBACAS) nevar izmantot, un ne Maxima, ne GeoGebra nevar izmantot saja datora. Izvelieties vienu no tiem iestatijumos, instalejiet WordMat ar Maxima vai atjaunojiet licenci www.wordmat.dk.
+1457#£Nav aktivas WordMat+ licences. \n\nWordMat+ joprojam var izmantot, tacu sis funkcijas nav aktivas: {1}WordMat+ pasa CAS (WordMat+ CAS). Maxima vai GeoGe{1}bra grafiki tiek skaititi WordMat GeoGebra loga. Tie tiek atteloti parlukprogramma{1}Formulu ievietosana no formulu kolekcijas{1}Sinusa regresija{1}Pielagot izvelni\n\nNoklikskiniet uz OK, lai dotos uz www.wordmat.dk
+1458#£Nav aktivas WordMat+ licences, tapec WordMat+ pasa CAS (WordMat+ CAS) nevar izmantot, un ne Maxima, ne GeoGebra nevar izmantot saja datora. Izvelieties vienu no tiem iestatijumos, instalejiet WordMat ar Maxima vai atjaunojiet licenci www.wordmat.dk.
 1459#£Maxima nav dala no sis WordMat+ versijas
 1460#£Vienadojums jau ir numurets.
 1461#£Numuretu vienadojumu tabula nevar ievietot.
@@ -1681,7 +1681,7 @@
 1680#£Jaievada tiesi 3 lenki/malas, bet ne tikai 3 lenki. \nTatad: \n1 mala + 2 lenki\n2 malas + 1 lenkis (iespejams, 2 risinajumi)\n3 lapas
 1681#£Kur tiesi tiek prasita atbilde. Var ietekmet aprekina laiku.
 1682#£LaTeX kods nav atrasts. Izvelieties kodu vai novietojiet kursoru LaTeX vienadojuma (piemeram, {1} vai {2}).
-1683#£{1} {2} VBACAS nevareja nolasit, un LaTeX dokumenta ta ir rakstita ka teksts ({3}).
+1683#£{1} {2} WordMat+ CAS nevareja nolasit, un LaTeX dokumenta ta ir rakstita ka teksts ({3}).
 1684#£Divergencei {1} nepieciesama vektorfunkcija. Funkcijas {2} gradientu raksta {3}
 1685#£Rotoram (curl) {1} nepieciesama vektorfunkcija ar 2 vai 3 koordinatam
 1686#£{1} prasa, lai {2} butu tikpat daudz koordinatu, cik mainigo
@@ -1856,6 +1856,43 @@
 1855#£reizinajums
 1856#£WordMat+ lauj veikt matematiskos aprekinus Word vide.\nWordMat razo Mikael Sams¿e S¿rensen, Nyborg gimnazija, EDUAP 2009-{1}.
 1857#£Izmantot JavaScript CAS (atraks)
-1858#£WordMat+ CAS darbina JavaScript dzinejs QuickJS. Bez atzimes rekina VBACAS.
+1858#£WordMat+ CAS darbina JavaScript dzinejs QuickJS. Bez atzimes rekina WordMat+ CAS (VBA).
 1859#£Iebuvetais CAS: {1}
 1860#£JavaScript dzinejs: QuickJS, © Fabrice Bellard, Charlie Gordon u. c. (MIT licence)
+1861#£Rada grafikus, punktus, vektorus un statistiku WordMat+ pasa grafiku programma. Internets nav nepieciesams.
+1862#£Ievietot ekranuznemumu
+1863#£Atvert grafiku programma {1}
+1864#£GeoGebra CAS ka rezerve
+1865#£Ja WordMat+ pats to nevar aprekinat, tiek izmeginats GeoGebra CAS. Skaidrojuma tad redzams (GeoGebra).
+1866#£Grafisko risinajumu var izmantot tikai vienam vienadojumam vai nevienadibai, piem., x^2=2x+3.
+1867#£Vienadojumu nevar grafiski atrisinat attieciba pret {1} programma GeoGebra, ja taja ir ari {2}.
+1868#£Alt+L uzreiz atrisina vienadojumu ar vienu mainigo. Poga un Alt+Shift+L vienmer parada dialoglodzinu.
+1869#£Pirms kursora nav neviena vienadojuma ar rezultatu.
+1870#£Ievieto iepriekseja vienadojuma rezultatu: vienadojuma beigas pie kursora vai ka jaunu vienadojumu. Tulit nospiediet velreiz, lai iegutu rezultatu pirms ta.
+1871#£Vienadojumam nav mainigo, attieciba pret kuriem to atrisinat.
+1872#£Novietojiet kursoru kada lapas teksta.
+1873#£Vienmer parada dialoglodzinu, kura izvelaties mainigo, pagaidu definicijas un risinasanas metodi.
+1874#£{1} netika atrasts. Instalejiet WordMat velreiz.
+1875#£WordMat fails MathMenu.dll ir vecaka versija bez JavaScript. Instalejiet WordMat velreiz.
+1876#£Nav aktivas WordMat+ licences.\n\nWordMat+ for OneNote rekina ar pasa WordMat+ CAS, kam nepieciesama licence. Skatiet www.wordmat.dk.
+1877#£GeoGebra (grafiki un CAS) tiek izmantota saskana ar Eduap un GeoGebra vienosanos.
+1878#£WordMat+ licence
+1879#£WordMat+ prieks Office ir nepieciesama licence: jusu skolas partneriba ar Eduap vai aktivizacijas kods, ko sanemat, iegadajoties WordMat+ timekla vietne.
+1880#£Aktivizacijas kods:
+1881#£Aktivizet
+1882#£Aktivizacijas koda jabut 20 burtiem un cipariem.
+1883#£Aktivizacijas kods netika pienemts. Iespejams, tas jau ir izmantots cita datora vai licences periods ir beidzies.
+1884#£WordMat+ ir aktivizets lidz {1} ieskaitot.
+1885#£WordMat+ aktivizets ar aktivizacijas kodu lidz {1} ieskaitot
+1886#£WordMat+ licence ir beigusies. WordMat+ joprojam var izmantot, bet sis funkcijas nav aktivas:{1}WordMat+ pasu CAS. Aprekinus veic GeoGebra{1}WordMat+ grafiks. Grafiki tiek raditi GeoGebra{1}Formulu ievietosana no formulu krajuma{1}Sinusa regresija
+1887#£WordMat+ pasu CAS ir nepieciesama aktiva licence, un GeoGebra to nevareja aprekinat.
+1888#£Ekrana tastatura
+1889#£WordMat+ pieder Eduap. © Eduap 2009-{1}. Visas tiesibas aizsargatas.
+1890#£Grafiki: JSXGraph, © Matthias Ehmann, Alfred Wassermann u. c. (MIT licence)
+1891#£WordMat+ lauj veikt matematiskos aprekinus Word vide.\nWordMat+ veido Mikael Sams¿e S¿rensen, Nyborg gimnazija, EDUAP 2009-{1}.
+1892#£GeoGebra (grafiki un CAS) tiek izmantota saskana ar Eduap un GeoGebra GmbH licences un sadarbibas ligumu, www.geogebra.org.
+1893#£Mazs teksts
+1894#£Videjs teksts
+1895#£Liels teksts
+1896#£Atstarpe ka tukstosu atdalitajs
+1897#£Skaitli rezultatos tiek rakstiti ar atstarpi starp tukstosiem, piem., 12 345 678. Ar atstarpem ievaditie skaitli vienmer tiek saprasti.
