@@ -1902,3 +1902,30 @@
 1901#£{1} valgt
 1902#£Alle
 1903#£Uden flueben skrives kun tallene, fx c=299792458 i stedet for c=299792458 m/s. Brug det, når enheder er slået fra.
+1904#£Vælg de enheder, resultater skal skrives i, eller skriv dem i feltet adskilt af komma. Et tomt felt giver SI-enheder.
+1905#£Grundstørrelser
+1906#£Mekanik og energi
+1907#£El og stråling
+1908#£Længde
+1909#£Masse
+1910#£Tid
+1911#£Strøm
+1912#£Temperatur
+1913#£Stofmængde
+1914#£Volumen
+1915#£Kraft
+1916#£Energi
+1917#£Effekt
+1918#£Tryk
+1919#£Frekvens, aktivitet
+1920#£Ladning
+1921#£Spænding
+1922#£Modstand
+1923#£Kapacitans
+1924#£Magnetfelt
+1925#£Dosis
+1926#£Eksempel:
+1927#£Senest brugte:
+1928#£{1} bruges ikke, fordi {2} står før den og er samme slags enhed.
+1929#£Resultater skrives i SI-enheder.
+1930#£Vælg enheder

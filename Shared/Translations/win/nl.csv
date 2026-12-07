@@ -1902,3 +1902,30 @@
 1901#£{1} geselecteerd
 1902#£Alle
 1903#£Zonder vinkje worden alleen de cijfers geschreven, bijvoorbeeld c=299792458 in plaats van c=299792458 m/s. Gebruik het wanneer eenheden zijn uitgeschakeld.
+1904#£Kies de eenheden waarin de resultaten zijn geschreven, of typ ze in het veld, gescheiden door komma's. Een leeg veld geeft SI-eenheden.
+1905#£Basisgrootheden
+1906#£Mechanica en energie
+1907#£Elektriciteit en straling
+1908#£Lengte
+1909#£Massa
+1910#£Tijd
+1911#£Stroom
+1912#£Temperatuur
+1913#£Stofhoeveelheid
+1914#£Volume
+1915#£Kracht
+1916#£Energie
+1917#£Vermogen
+1918#£Druk
+1919#£Frequentie, activiteit
+1920#£Lading
+1921#£Spanning
+1922#£Weerstand
+1923#£Capaciteit
+1924#£Magnetisch veld
+1925#£Dosis
+1926#£Voorbeeld:
+1927#£Recent gebruikt:
+1928#£{1} wordt niet gebruikt, omdat {2} eraan voorafgaat en hetzelfde soort eenheid is.
+1929#£Resultaten worden geschreven in SI-eenheden.
+1930#£Eenheden kiezen

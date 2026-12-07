@@ -1902,3 +1902,30 @@
 1901#£{1} valitud
 1902#£Kõik
 1903#£Ilma linnukeseta kirjutatakse ainult arvud, nt c=299792458, mitte c=299792458 m/s. Kasuta seda, kui ühikud on välja lülitatud.
+1904#£Valige ühikud, milles tulemused on kirjutatud, või tippige need väljale, eraldatuna komadega. Tühi väli annab SI-ühikuid.
+1905#£Põhisuurused
+1906#£Mehaanika ja energia
+1907#£Elekter ja kiirgus
+1908#£Pikkus
+1909#£Mass
+1910#£Aeg
+1911#£Voolutugevus
+1912#£Temperatuur
+1913#£Ainehulk
+1914#£Ruumala
+1915#£Jõud
+1916#£Energia
+1917#£Võimsus
+1918#£Rõhk
+1919#£Sagedus, aktiivsus
+1920#£Laeng
+1921#£Pinge
+1922#£Takistus
+1923#£Mahtuvus
+1924#£Magnetväli
+1925#£Doos
+1926#£Näide:
+1927#£Hiljuti kasutatud:
+1928#£{1} ei kasutata, sest {2} on enne seda ja on sama liiki ühik.
+1929#£Tulemused on kirjutatud SI ühikutes.
+1930#£Vali ühikud

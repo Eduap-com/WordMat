@@ -1902,3 +1902,30 @@
 1901#£{1} selected
 1902#£All
 1903#£Without the check mark only the numbers are written, e.g. c=299792458 instead of c=299792458 m/s. Use it when units are turned off.
+1904#£Choose the units that results are written in, or type them in the field, separated by commas. An empty field gives SI units.
+1905#£Base quantities
+1906#£Mechanics and energy
+1907#£Electricity and radiation
+1908#£Length
+1909#£Mass
+1910#£Time
+1911#£Current
+1912#£Temperature
+1913#£Amount of substance
+1914#£Volume
+1915#£Force
+1916#£Energy
+1917#£Power
+1918#£Pressure
+1919#£Frequency, activity
+1920#£Charge
+1921#£Voltage
+1922#£Resistance
+1923#£Capacitance
+1924#£Magnetic field
+1925#£Dose
+1926#£Example:
+1927#£Recently used:
+1928#£{1} is not used, because {2} comes before it and is the same kind of unit.
+1929#£Results are written in SI units.
+1930#£Choose units

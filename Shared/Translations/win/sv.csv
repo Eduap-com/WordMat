@@ -1902,3 +1902,30 @@
 1901#£{1} valda
 1902#£Alla
 1903#£Utan bocken skrivs endast talen, t.ex. c=299792458 istället för c=299792458 m/s. Använd det när enheter är avstängda.
+1904#£Välj de enheter som resultaten skrivs i, eller skriv in dem i fältet, separerade med kommatecken. Ett tomt fält ger SI-enheter.
+1905#£Grundstorheter
+1906#£Mekanik och energi
+1907#£Elektricitet och strålning
+1908#£Längd
+1909#£Massa
+1910#£Tid
+1911#£Ström
+1912#£Temperatur
+1913#£Substansmängd
+1914#£Volym
+1915#£Kraft
+1916#£Energi
+1917#£Effekt
+1918#£Tryck
+1919#£Frekvens, aktivitet
+1920#£Laddning
+1921#£Spänning
+1922#£Resistans
+1923#£Kapacitans
+1924#£Magnetfält
+1925#£Dos
+1926#£Exempel:
+1927#£Nyligen använt:
+1928#£{1} används inte, eftersom {2} kommer före det och är samma typ av enhet.
+1929#£Resultaten skrivs i SI-enheter.
+1930#£Välj enheter

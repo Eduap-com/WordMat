@@ -1902,3 +1902,30 @@
 1901#£Wybrano: {1}
 1902#£Wszystkie
 1903#£Bez znaku wyboru zapisywane sa tylko liczby, np. c=299792458 zamiast c=299792458 m/s. Uzywaj go, gdy jednostki sa wylaczone.
+1904#£Wybierz jednostki, w których wyniki sa zapisane, lub wpisz je w polu, oddzielone przecinkami. Puste pole daje jednostki SI.
+1905#£Wielkosci podstawowe
+1906#£Mechanika i energia
+1907#£Elektrycznosc i promieniowanie
+1908#£Dlugosc
+1909#£Masa
+1910#£Czas
+1911#£Natezenie pradu
+1912#£Temperatura
+1913#£Licznosc materii
+1914#£Objetosc
+1915#£Sila
+1916#£Energia
+1917#£Moc
+1918#£Cisnienie
+1919#£Czestotliwosc, aktywnosc
+1920#£Ladunek
+1921#£Napiecie
+1922#£Opór
+1923#£Pojemnosc
+1924#£Pole magnetyczne
+1925#£Dawka
+1926#£Przyklad:
+1927#£Ostatnio uzywane:
+1928#£{1} nie jest uzywana, poniewaz {2} jest przed nia i stanowi ten sam rodzaj jednostki.
+1929#£Wyniki zapisywane sa w jednostkach SI.
+1930#£Wybierz jednostki

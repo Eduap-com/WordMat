@@ -1902,3 +1902,30 @@
 1901#£{1} ausgewählt
 1902#£Alle
 1903#£Ohne Häkchen werden nur die Zahlen geschrieben, z. B. c=299792458 statt c=299792458 m/s. Verwenden Sie es, wenn Einheiten ausgeschaltet sind.
+1904#£Wählen Sie die Einheiten, in denen die Ergebnisse geschrieben werden, oder geben Sie sie im Feld ein, getrennt durch Kommas. Ein leeres Feld liefert SI-Einheiten.
+1905#£Basisgrößen
+1906#£Mechanik und Energie
+1907#£Elektrizität und Strahlung
+1908#£Länge
+1909#£Masse
+1910#£Zeit
+1911#£Stromstärke
+1912#£Temperatur
+1913#£Stoffmenge
+1914#£Volumen
+1915#£Kraft
+1916#£Energie
+1917#£Leistung
+1918#£Druck
+1919#£Frequenz, Aktivität
+1920#£Ladung
+1921#£Spannung
+1922#£Widerstand
+1923#£Kapazität
+1924#£Magnetfeld
+1925#£Dosis
+1926#£Beispiel:
+1927#£Kürzlich verwendet:
+1928#£{1} wird nicht verwendet, weil {2} davor kommt und dieselbe Art von Einheit ist.
+1929#£Die Ergebnisse werden in SI-Einheiten geschrieben.
+1930#£Einheiten auswählen

@@ -1902,3 +1902,30 @@
 1901#£{1} seleccionadas
 1902#£Todas
 1903#£Sin la marca de verificación solo se escriben los números, por ejemplo, c=299792458 en lugar de c=299792458 m/s. Úsalo cuando las unidades estén desactivadas.
+1904#£Elige las unidades en las que se escriben los resultados, o escríbelas en el campo, separadas por comas. Un campo vacío da unidades SI.
+1905#£Magnitudes básicas
+1906#£Mecánica y energía
+1907#£Electricidad y radiación
+1908#£Longitud
+1909#£Masa
+1910#£Tiempo
+1911#£Corriente
+1912#£Temperatura
+1913#£Cantidad de sustancia
+1914#£Volumen
+1915#£Fuerza
+1916#£Energía
+1917#£Potencia
+1918#£Presión
+1919#£Frecuencia, actividad
+1920#£Carga
+1921#£Tensión
+1922#£Resistencia
+1923#£Capacitancia
+1924#£Campo magnético
+1925#£Dosis
+1926#£Ejemplo:
+1927#£Usadas recientemente:
+1928#£{1} no se utiliza, porque {2} precede y es del mismo tipo de unidad.
+1929#£Los resultados se escriben en unidades SI.
+1930#£Elige unidades

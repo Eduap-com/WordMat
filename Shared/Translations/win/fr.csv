@@ -1902,3 +1902,30 @@
 1901#£{1} sélectionnées
 1902#£Toutes
 1903#£Sans la coche, seuls les nombres sont écrits, par exemple c=299792458 au lieu de c=299792458 m/s. Utilisez-le lorsque les unités sont désactivées.
+1904#£Choisissez les unités dans lesquelles les résultats sont écrits, ou tapez-les dans le champ, séparés par des virgules. Un champ vide donne des unités SI.
+1905#£Grandeurs de base
+1906#£Mécanique et énergie
+1907#£Électricité et rayonnement
+1908#£Longueur
+1909#£Masse
+1910#£Temps
+1911#£Courant
+1912#£Température
+1913#£Quantité de matière
+1914#£Volume
+1915#£Force
+1916#£Énergie
+1917#£Puissance
+1918#£Pression
+1919#£Fréquence, activité
+1920#£Charge
+1921#£Tension
+1922#£Résistance
+1923#£Capacité
+1924#£Champ magnétique
+1925#£Dose
+1926#£Exemple :
+1927#£Récemment utilisées :
+1928#£{1} n'est pas utilisé, car {2} vient avant et c'est le même type d'unité.
+1929#£Les résultats sont écrits en unités SI.
+1930#£Choisir des unités

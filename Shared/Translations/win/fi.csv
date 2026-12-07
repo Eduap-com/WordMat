@@ -1902,3 +1902,30 @@
 1901#£{1} valittu
 1902#£Kaikki
 1903#£Ilman valintamerkkiä kirjoitetaan vain luvut, esim. c=299792458 eikä c=299792458 m/s. Käytä sitä, kun yksiköt ovat pois päältä.
+1904#£Valitse yksiköt, joilla tulokset kirjoitetaan, tai kirjoita ne kenttään pilkuilla erotettuna. Tyhjä kenttä antaa SI-yksiköt.
+1905#£Perussuureet
+1906#£Mekaniikka ja energia
+1907#£Sähkö ja säteily
+1908#£Pituus
+1909#£Massa
+1910#£Aika
+1911#£Sähkövirta
+1912#£Lämpötila
+1913#£Ainemäärä
+1914#£Tilavuus
+1915#£Voima
+1916#£Energia
+1917#£Teho
+1918#£Paine
+1919#£Taajuus, aktiivisuus
+1920#£Varaus
+1921#£Jännite
+1922#£Resistanssi
+1923#£Kapasitanssi
+1924#£Magneettikenttä
+1925#£Annos
+1926#£Esimerkki:
+1927#£Äskettäin käytetyt:
+1928#£Yksikköä {1} ei käytetä, koska {2} on ennen sitä ja on samanlainen yksikkö.
+1929#£Tulokset kirjoitetaan SI-yksiköissä.
+1930#£Valitse yksiköt

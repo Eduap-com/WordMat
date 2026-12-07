@@ -1902,3 +1902,30 @@
 1901#£{1} valgt
 1902#£Alle
 1903#£Uten haken skrives bare tallene, f.eks. c=299792458 i stedet for c=299792458 m/s. Bruk det når enheter er slått av.
+1904#£Velg enhetene resultatene skrives i, eller skriv dem inn i feltet, adskilt med kommaer. Et tomt felt gir SI-enheter.
+1905#£Grunnstørrelser
+1906#£Mekanikk og energi
+1907#£Elektrisitet og stråling
+1908#£Lengde
+1909#£Masse
+1910#£Tid
+1911#£Strøm
+1912#£Temperatur
+1913#£Stoffmengde
+1914#£Volum
+1915#£Kraft
+1916#£Energi
+1917#£Effekt
+1918#£Trykk
+1919#£Frekvens, aktivitet
+1920#£Ladning
+1921#£Spenning
+1922#£Resistans
+1923#£Kapasitans
+1924#£Magnetfelt
+1925#£Dose
+1926#£Eksempel:
+1927#£Nylig brukt:
+1928#£{1} brukes ikke, fordi {2} kommer før det og er samme type enhet.
+1929#£Resultatene skrives i SI-enheter.
+1930#£Velg enheter
