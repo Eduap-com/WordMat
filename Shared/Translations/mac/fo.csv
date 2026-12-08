@@ -1025,7 +1025,7 @@
 1024#£Ein nggj œtg‡va av WordMat er kl‡r at taka niur. \nT’indi:  \n{1}\nTœ verur nœ v’saur v’ari til niurhaldss’una
 1025#£Ein feilur var ’ sambandi vi at kanna fyri eina dagf¿ring. Tœ verur nœ sendur til heimas’una, har tœ kanst s’ggja, um ein nggj dagf¿ring kemur. Nœverandi œtg‡va er: {1}
 1026#£Uppdateringin kann ikki takast niur sj‡lvvirkandi ‡ hesi teldu (WordMat's MathMenu.dll manglar ella ein eldri œtg‡va). Tœ verur nœ v’saur til niurhalss’una.
-1027#£Niurhala installati—nsf’luna
+1027#£Niurhalar
 1028#£Installati—nsf’lan hevur ikki eina galdandi talgilda undirskrift fr‡ Eduap. Hon er aftur strika.
 1029#£Installati—nsf’lan var ikki tikin niur r¾tt
 1030#£Installati—nsf’lan er tikin niur. \nTrst OK fyri at byrja dagf¿ringina. Tœ verur biin um at goyma og lata Word aftur.
@@ -1896,3 +1896,36 @@
 1895#£St—r skrift
 1896#£Millumrœm sum tœsundskil
 1897#£T¿l ’ œrslitum vera skriva vi millumrœmi millum tœsundini, t.d. 12 345 678. T¿l, sum eru skriva vi millumrœmi, vera alt’ skilt.
+1898#£òttrykki er ikki ein javna, so ta kann ikki loysast.\nUm tœ meinti Rokna œt, so brœka snarvegin Alt + B.
+1899#£S—larradius
+1900#£Vi eindum
+1901#£{1} vald
+1902#£¯ll
+1903#£Utan hak eru bert t¿lini skriva, t.d. c=299792458 ’ stain fyri c=299792458 m/s. Brœka ta, t‡ eindir eru sl¿ktar.
+1904#£Vel t¾r eindir, sum œrslitini vera skriva ’, ella skriva t¾r ’ teigin, skildar vi kommum. Ein t—mur teigur gevur SI-eindir.
+1905#£Grundst¿ddir
+1906#£Mekanikkur og orka
+1907#£Elektrisitetur og geislun
+1908#£Longd
+1909#£Massi
+1910#£T’
+1911#£Streymur
+1912#£Hitastig
+1913#£Evnisn¿gd
+1914#£Rœmm‡l
+1915#£Kraft
+1916#£Orka
+1917#£Effekt
+1918#£Trst
+1919#£T’ttleiki, virkni
+1920#£L¿ing
+1921#£Spenningur
+1922#£M—tst¿a
+1923#£Kapasitans
+1924#£Magnetfelt
+1925#£Dosis
+1926#£D¿mi:
+1927#£Nliga brœkt:
+1928#£{1} verur ikki brœkt, t’ {2} kemur ‡renn og er sama slag av eind.
+1929#£òrslitini eru skriva ’ SI-eindum.
+1930#£Vel eindir

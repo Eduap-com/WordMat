@@ -1025,7 +1025,7 @@
 1024#£Une nouvelle version de WordMat est prête à être téléchargée. \nActualités :  \n{1}\nVous serez désormais redirigé vers la page de téléchargement
 1025#£Il y a eu une erreur liée à la vérification d'une mise à jour. Vous serez désormais envoyé sur le site web, où vous pourrez vérifier s'il y a une nouvelle mise à jour. La version actuelle est : {1}
 1026#£La mise à jour ne peut pas être téléchargée automatiquement sur cet ordinateur (le MathMenu.dll de WordMat manque ou une version plus ancienne). Vous serez alors redirigé vers la page de téléchargement.
-1027#£Téléchargement du fichier d'installation
+1027#£Téléchargement
 1028#£Le fichier d'installation ne possède pas de signature numérique valide d'Eduap. Il a de nouveau été supprimé.
 1029#£Le fichier d'installation n'a pas été téléchargé correctement
 1030#£Le fichier d'installation a été téléchargé. \nCliquez sur OK pour lancer la mise à jour. Vous serez invité à enregistrer et fermer Word.
@@ -1896,3 +1896,36 @@
 1895#£Grand texte
 1896#£Espace comme séparateur de milliers
 1897#£Les nombres des résultats sont écrits avec une espace entre les milliers, p. ex. 12 345 678. Les nombres saisis avec des espaces sont toujours compris.
+1898#£L'expression n'est pas une équation, donc elle ne peut pas être résolue.\nSi vous vouliez dire Calculer, utilisez le raccourci clavier Alt + B.
+1899#£Rayon du soleil
+1900#£Avec des unités
+1901#£{1} sélectionnées
+1902#£Toutes
+1903#£Sans la coche, seuls les nombres sont écrits, par exemple c=299792458 au lieu de c=299792458 m/s. Utilisez-le lorsque les unités sont désactivées.
+1904#£Choisissez les unités dans lesquelles les résultats sont écrits, ou tapez-les dans le champ, séparés par des virgules. Un champ vide donne des unités SI.
+1905#£Grandeurs de base
+1906#£Mécanique et énergie
+1907#£Électricité et rayonnement
+1908#£Longueur
+1909#£Masse
+1910#£Temps
+1911#£Courant
+1912#£Température
+1913#£Quantité de matière
+1914#£Volume
+1915#£Force
+1916#£Énergie
+1917#£Puissance
+1918#£Pression
+1919#£Fréquence, activité
+1920#£Charge
+1921#£Tension
+1922#£Résistance
+1923#£Capacité
+1924#£Champ magnétique
+1925#£Dose
+1926#£Exemple :
+1927#£Récemment utilisées :
+1928#£{1} n'est pas utilisé, car {2} vient avant et c'est le même type d'unité.
+1929#£Les résultats sont écrits en unités SI.
+1930#£Choisir des unités

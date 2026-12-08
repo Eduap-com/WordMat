@@ -1025,7 +1025,7 @@
 1024#£Det finns en ny version av WordMat redo att laddas ner. \nNyheter:  \n{1}\nDu kommer nu att omdirigeras till nedladdningssidan
 1025#£Det uppstod ett fel i samband med att kontrollera om en uppdatering skulle finnas. Du kommer nu att skickas till webbplatsen där du kan se om det finns en ny uppdatering. Den nuvarande versionen är: {1}
 1026#£Uppdateringen kan inte laddas ner automatiskt på denna dator (WordMats MathMenu.dll saknas eller en äldre version). Du kommer nu att omdirigeras till nedladdningssidan.
-1027#£Nedladdning av installationsfilen
+1027#£Laddar ned
 1028#£Installationsfilen har ingen giltig digital signatur från Eduap. Den har raderats igen.
 1029#£Installationsfilen laddades inte ner korrekt
 1030#£Installationsfilen har laddats ner. \nKlicka på OK för att starta uppdateringen. Du kommer att bli ombedd att spara och stänga Word.
@@ -1896,3 +1896,36 @@
 1895#£Stor text
 1896#£Mellanslag som tusentalsavgränsare
 1897#£Tal i resultat skrivs med mellanslag mellan tusentalen, t.ex. 12 345 678. Tal som skrivits med mellanslag förstås alltid.
+1898#£Uttrycket är inte en ekvation, så det kan inte lösas.\nOm du menade Beräkna, använd kortkommandot Alt + B.
+1899#£Solens radie
+1900#£Med enheter
+1901#£{1} valda
+1902#£Alla
+1903#£Utan bocken skrivs endast talen, t.ex. c=299792458 istället för c=299792458 m/s. Använd det när enheter är avstängda.
+1904#£Välj de enheter som resultaten skrivs i, eller skriv in dem i fältet, separerade med kommatecken. Ett tomt fält ger SI-enheter.
+1905#£Grundstorheter
+1906#£Mekanik och energi
+1907#£Elektricitet och strålning
+1908#£Längd
+1909#£Massa
+1910#£Tid
+1911#£Ström
+1912#£Temperatur
+1913#£Substansmängd
+1914#£Volym
+1915#£Kraft
+1916#£Energi
+1917#£Effekt
+1918#£Tryck
+1919#£Frekvens, aktivitet
+1920#£Laddning
+1921#£Spänning
+1922#£Resistans
+1923#£Kapacitans
+1924#£Magnetfält
+1925#£Dos
+1926#£Exempel:
+1927#£Nyligen använt:
+1928#£{1} används inte, eftersom {2} kommer före det och är samma typ av enhet.
+1929#£Resultaten skrivs i SI-enheter.
+1930#£Välj enheter

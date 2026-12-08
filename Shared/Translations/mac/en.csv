@@ -1025,7 +1025,7 @@
 1024#£There is a new version of WordMat ready for download. \nNews:  \n{1}\nYou will now be redirected to the download page
 1025#£There was an error in connection with checking for an update. You will now be sent to the website, where you can see if there is a new update. The current version is: {1}
 1026#£The update cannot be downloaded automatically on this computer (WordMat's MathMenu.dll is missing or an older version). You will now be redirected to the download page.
-1027#£Downloading the installation file
+1027#£Downloading
 1028#£The installation file does not have a valid digital signature from Eduap. It has been deleted again.
 1029#£The installation file was not downloaded correctly
 1030#£The installation file has been downloaded. \nClick OK to start the update. You will be prompted to save and close Word.
@@ -1896,3 +1896,36 @@
 1895#£Large text
 1896#£Space as thousands separator
 1897#£Numbers in results are written with a space between the thousands, e.g. 12 345 678. Numbers typed with spaces are always understood.
+1898#£The expression is not an equation, so it cannot be solved.\nIf you meant Calculate, use the keyboard shortcut Alt + B.
+1899#£Radius of the sun
+1900#£With units
+1901#£{1} selected
+1902#£All
+1903#£Without the check mark only the numbers are written, e.g. c=299792458 instead of c=299792458 m/s. Use it when units are turned off.
+1904#£Choose the units that results are written in, or type them in the field, separated by commas. An empty field gives SI units.
+1905#£Base quantities
+1906#£Mechanics and energy
+1907#£Electricity and radiation
+1908#£Length
+1909#£Mass
+1910#£Time
+1911#£Current
+1912#£Temperature
+1913#£Amount of substance
+1914#£Volume
+1915#£Force
+1916#£Energy
+1917#£Power
+1918#£Pressure
+1919#£Frequency, activity
+1920#£Charge
+1921#£Voltage
+1922#£Resistance
+1923#£Capacitance
+1924#£Magnetic field
+1925#£Dose
+1926#£Example:
+1927#£Recently used:
+1928#£{1} is not used, because {2} comes before it and is the same kind of unit.
+1929#£Results are written in SI units.
+1930#£Choose units

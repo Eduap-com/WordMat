@@ -1025,7 +1025,7 @@
 1024#£Je pripravena nová verze WordMatu ke stazení. \nNovinky:  \n{1}\nNyní budete presmerováni na stránku ke stazení
 1025#£Pri kontrole aktualizace doslo k chybe. Nyní budete presmerováni na web, kde muzete zjistit, zda je k dispozici nová aktualizace. Aktuální verze je: {1}
 1026#£Aktualizace nelze na tomto pocítaci automaticky stáhnout (chybí MathMenu.dll WordMatu nebo je starsí verze). Nyní budete presmerováni na stránku ke stazení.
-1027#£Stahování instalacního souboru
+1027#£Stahování
 1028#£Instalacní soubor nemá platn digitální podpis od Eduap. Byl opet smazán.
 1029#£Instalacní soubor nebyl správne stazen
 1030#£Instalacní soubor byl stazen. \nKliknete na OK pro spustení aktualizace. Budete vyzváni k ulození a zavrení Wordu.
@@ -1896,3 +1896,36 @@
 1895#£Velké písmo
 1896#£Mezera jako oddelovac tisícu
 1897#£Císla ve vsledcích se zapisují s mezerou mezi tisíci, napr. 12 345 678. Císla zadaná s mezerami jsou vzdy rozpoznána.
+1898#£Vraz není rovnice, takze jej nelze vyresit.\nPokud jste meli na mysli Vypocítat, pouzijte klávesovou zkratku Alt + B.
+1899#£Polomer slunce
+1900#£S jednotkami
+1901#£Vybráno: {1}
+1902#£Vsechny
+1903#£Bez zaskrtnutí se písí pouze císla, napr. c=299792458 místo c=299792458 m/s. Pouzijte ho, kdyz jsou jednotky vypnuté.
+1904#£Vyberte jednotky, ve kterch se zapisují vsledky, nebo je zadejte do pole oddelené cárkami. Prázdné pole dává jednotky SI.
+1905#£Základní veliciny
+1906#£Mechanika a energie
+1907#£Elektrina a zárení
+1908#£Délka
+1909#£Hmotnost
+1910#£Cas
+1911#£Proud
+1912#£Teplota
+1913#£Látkové mnozství
+1914#£Objem
+1915#£Síla
+1916#£Energie
+1917#£Vkon
+1918#£Tlak
+1919#£Frekvence, aktivita
+1920#£Náboj
+1921#£Napetí
+1922#£Odpor
+1923#£Kapacita
+1924#£Magnetické pole
+1925#£Dávka
+1926#£Príklad:
+1927#£Nedávno pouzité:
+1928#£{1} se nepouzívá, protoze {2} predchází a jedná se o stejn typ jednotky.
+1929#£Vsledky jsou zapisovány v jednotkách SI.
+1930#£Vyberte jednotky

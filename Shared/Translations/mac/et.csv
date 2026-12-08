@@ -1025,7 +1025,7 @@
 1024#£WordMati uus versioon on allalaadimiseks valmis. \nUudised:  \n{1}\nTeid suunatakse nŸŸd allalaadimislehele
 1025#£Uuenduse kontrollimisel tekkis viga. NŸŸd suunatakse sind veebilehele, kus saad vaadata, kas on uus uuendus. Praegune versioon on: {1}
 1026#£Uuendust ei saa selles arvutis automaatselt alla laadida (WordMati MathMenu.dll puudub v›i vanem versioon). NŸŸd suunatakse sind allalaadimislehele.
-1027#£Paigaldusfaili allalaadimine
+1027#£Allalaadimine
 1028#£Paigaldusfailil ei ole kehtivat digitaalset allkirja Eduapist. See on taas kustutatud.
 1029#£Paigaldusfail ei olnud ›igesti alla laaditud
 1030#£Paigaldusfail on alla laaditud. \nKl›psa OK, et alustada uuendust. Sind palutakse salvestada ja sulgeda Word.
@@ -1896,3 +1896,36 @@
 1895#£Suur tekst
 1896#£TŸhik tuhandete eraldajana
 1897#£Tulemuste arvud kirjutatakse tŸhikuga tuhandete vahel, nt 12 345 678. TŸhikutega sisestatud arve m›istetakse alati.
+1898#£Avaldis ei ole v›rrand, seega seda ei saa lahendada.\nKui pidasid silmas Arvutama, kasuta kiirklahvi Alt + B.
+1899#£PŠikese raadius
+1900#£†ksustega
+1901#£{1} valitud
+1902#£K›ik
+1903#£Ilma linnukeseta kirjutatakse ainult arvud, nt c=299792458, mitte c=299792458 m/s. Kasuta seda, kui Ÿhikud on vŠlja lŸlitatud.
+1904#£Valige Ÿhikud, milles tulemused on kirjutatud, v›i tippige need vŠljale, eraldatuna komadega. TŸhi vŠli annab SI-Ÿhikuid.
+1905#£P›hisuurused
+1906#£Mehaanika ja energia
+1907#£Elekter ja kiirgus
+1908#£Pikkus
+1909#£Mass
+1910#£Aeg
+1911#£Voolutugevus
+1912#£Temperatuur
+1913#£Ainehulk
+1914#£Ruumala
+1915#£J›ud
+1916#£Energia
+1917#£V›imsus
+1918#£R›hk
+1919#£Sagedus, aktiivsus
+1920#£Laeng
+1921#£Pinge
+1922#£Takistus
+1923#£Mahtuvus
+1924#£MagnetvŠli
+1925#£Doos
+1926#£NŠide:
+1927#£Hiljuti kasutatud:
+1928#£{1} ei kasutata, sest {2} on enne seda ja on sama liiki Ÿhik.
+1929#£Tulemused on kirjutatud SI Ÿhikutes.
+1930#£Vali Ÿhikud

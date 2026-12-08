@@ -1025,7 +1025,7 @@
 1024#£Er is een nieuwe versie van WordMat klaar om te downloaden. \nNieuws:  \n{1}\nJe wordt nu doorgestuurd naar de downloadpagina
 1025#£Er was een fout in verband met het controleren op een update. Je wordt nu naar de website gestuurd, waar je kunt zien of er een nieuwe update is. De huidige versie is: {1}
 1026#£De update kan niet automatisch op deze computer worden gedownload (de MathMenu.dll van WordMat ontbreekt of een oudere versie). Je wordt nu doorgestuurd naar de downloadpagina.
-1027#£Het installatiebestand downloaden
+1027#£Downloaden
 1028#£Het installatiebestand heeft geen geldige digitale handtekening van Eduap. Het is opnieuw verwijderd.
 1029#£Het installatiebestand is niet correct gedownload
 1030#£Het installatiebestand is gedownload. \nKlik op OK om de update te starten. Je wordt gevraagd om Word op te slaan en te sluiten.
@@ -1896,3 +1896,36 @@
 1895#£Grote tekst
 1896#£Spatie als scheidingsteken voor duizendtallen
 1897#£Getallen in resultaten worden met een spatie tussen de duizendtallen geschreven, bijv. 12 345 678. Getallen die met spaties zijn getypt, worden altijd begrepen.
+1898#£De uitdrukking is geen vergelijking, dus deze kan niet worden opgelost.\nAls je Berekenen bedoelde, gebruik dan de sneltoets Alt + B.
+1899#£Straal van de zon
+1900#£Met eenheden
+1901#£{1} geselecteerd
+1902#£Alle
+1903#£Zonder vinkje worden alleen de cijfers geschreven, bijvoorbeeld c=299792458 in plaats van c=299792458 m/s. Gebruik het wanneer eenheden zijn uitgeschakeld.
+1904#£Kies de eenheden waarin de resultaten zijn geschreven, of typ ze in het veld, gescheiden door komma's. Een leeg veld geeft SI-eenheden.
+1905#£Basisgrootheden
+1906#£Mechanica en energie
+1907#£Elektriciteit en straling
+1908#£Lengte
+1909#£Massa
+1910#£Tijd
+1911#£Stroom
+1912#£Temperatuur
+1913#£Stofhoeveelheid
+1914#£Volume
+1915#£Kracht
+1916#£Energie
+1917#£Vermogen
+1918#£Druk
+1919#£Frequentie, activiteit
+1920#£Lading
+1921#£Spanning
+1922#£Weerstand
+1923#£Capaciteit
+1924#£Magnetisch veld
+1925#£Dosis
+1926#£Voorbeeld:
+1927#£Recent gebruikt:
+1928#£{1} wordt niet gebruikt, omdat {2} eraan voorafgaat en hetzelfde soort eenheid is.
+1929#£Resultaten worden geschreven in SI-eenheden.
+1930#£Eenheden kiezen

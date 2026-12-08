@@ -1025,7 +1025,7 @@
 1024#£Det finnes en ny versjon av WordMat klar for nedlasting. \nNyheter:  \n{1}\nDu vil nå bli omdirigert til nedlastingssiden
 1025#£Det oppsto en feil i forbindelse med å sjekke etter en oppdatering. Du vil nå bli sendt til nettsiden, hvor du kan se om det er en ny oppdatering. Den nåværende versjonen er: {1}
 1026#£Oppdateringen kan ikke lastes ned automatisk på denne datamaskinen (WordMats MathMenu.dll mangler eller en eldre versjon). Du vil nå bli omdirigert til nedlastingssiden.
-1027#£Nedlasting av installasjonsfilen
+1027#£Laster ned
 1028#£Installasjonsfilen har ikke en gyldig digital signatur fra Eduap. Den har blitt slettet igjen.
 1029#£Installasjonsfilen ble ikke lastet ned korrekt
 1030#£Installasjonsfilen er lastet ned. \nKlikk OK for å starte oppdateringen. Du vil bli bedt om å lagre og lukke Word.
@@ -1896,3 +1896,36 @@
 1895#£Stor skrift
 1896#£Mellomrom som tusenskilletegn
 1897#£Tall i resultater skrives med mellomrom mellom tusenene, f.eks. 12 345 678. Tall som er skrevet inn med mellomrom, forstås alltid.
+1898#£Uttrykket er ikke en ligning, så det kan ikke løses.\nHvis du mente Beregne, bruk hurtigtasten Alt + B.
+1899#£Solens radius
+1900#£Med enheter
+1901#£{1} valgt
+1902#£Alle
+1903#£Uten haken skrives bare tallene, f.eks. c=299792458 i stedet for c=299792458 m/s. Bruk det når enheter er slått av.
+1904#£Velg enhetene resultatene skrives i, eller skriv dem inn i feltet, adskilt med kommaer. Et tomt felt gir SI-enheter.
+1905#£Grunnstørrelser
+1906#£Mekanikk og energi
+1907#£Elektrisitet og stråling
+1908#£Lengde
+1909#£Masse
+1910#£Tid
+1911#£Strøm
+1912#£Temperatur
+1913#£Stoffmengde
+1914#£Volum
+1915#£Kraft
+1916#£Energi
+1917#£Effekt
+1918#£Trykk
+1919#£Frekvens, aktivitet
+1920#£Ladning
+1921#£Spenning
+1922#£Resistans
+1923#£Kapasitans
+1924#£Magnetfelt
+1925#£Dose
+1926#£Eksempel:
+1927#£Nylig brukt:
+1928#£{1} brukes ikke, fordi {2} kommer før det og er samme type enhet.
+1929#£Resultatene skrives i SI-enheter.
+1930#£Velg enheter

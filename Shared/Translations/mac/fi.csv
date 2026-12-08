@@ -1025,7 +1025,7 @@
 1024#£WordMatista on uusi versio ladattavaksi. \nUutiset:  \n{1}\nSinut ohjataan nyt lataussivulle
 1025#£Päivityksen tarkistamisessa tapahtui virhe. Sinut ohjataan nyt verkkosivustolle, josta voit nähdä, onko päivitys tulossa. Nykyinen versio on: {1}
 1026#£Päivitystä ei voi ladata automaattisesti tälle tietokoneelle (WordMatin MathMenu.dll puuttuu tai vanhempi versio). Sinut ohjataan nyt lataussivulle.
-1027#£Asennustiedoston lataaminen
+1027#£Ladataan
 1028#£Asennustiedostolla ei ole voimassa olevaa digitaalista allekirjoitusta Eduapista. Se on poistettu jälleen.
 1029#£Asennustiedostoa ei ladattu oikein
 1030#£Asennustiedosto on ladattu. \nKlikkaa OK aloittaaksesi päivityksen. Sinua pyydetään tallentamaan ja sulkemaan Word.
@@ -1896,3 +1896,36 @@
 1895#£Suuri teksti
 1896#£Välilyönti tuhaterottimena
 1897#£Tulosten luvut kirjoitetaan välilyönnillä tuhansien välissä, esim. 12 345 678. Välilyönneillä kirjoitetut luvut ymmärretään aina.
+1898#£Lauseke ei ole yhtälö, joten sitä ei voi ratkaista.\nJos tarkoitit Laskea, käytä pikanäppäintä Alt + B.
+1899#£Auringon säde
+1900#£Yksiköiden kanssa
+1901#£{1} valittu
+1902#£Kaikki
+1903#£Ilman valintamerkkiä kirjoitetaan vain luvut, esim. c=299792458 eikä c=299792458 m/s. Käytä sitä, kun yksiköt ovat pois päältä.
+1904#£Valitse yksiköt, joilla tulokset kirjoitetaan, tai kirjoita ne kenttään pilkuilla erotettuna. Tyhjä kenttä antaa SI-yksiköt.
+1905#£Perussuureet
+1906#£Mekaniikka ja energia
+1907#£Sähkö ja säteily
+1908#£Pituus
+1909#£Massa
+1910#£Aika
+1911#£Sähkövirta
+1912#£Lämpötila
+1913#£Ainemäärä
+1914#£Tilavuus
+1915#£Voima
+1916#£Energia
+1917#£Teho
+1918#£Paine
+1919#£Taajuus, aktiivisuus
+1920#£Varaus
+1921#£Jännite
+1922#£Resistanssi
+1923#£Kapasitanssi
+1924#£Magneettikenttä
+1925#£Annos
+1926#£Esimerkki:
+1927#£Äskettäin käytetyt:
+1928#£Yksikköä {1} ei käytetä, koska {2} on ennen sitä ja on samanlainen yksikkö.
+1929#£Tulokset kirjoitetaan SI-yksiköissä.
+1930#£Valitse yksiköt

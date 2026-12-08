@@ -1025,7 +1025,7 @@
 1024#£Hay una nueva versión de WordMat lista para descargar. \nNoticias:  \n{1}\nAhora serás redirigido a la página de descarga
 1025#£Hubo un error relacionado con la búsqueda de una actualización. Ahora se te enviará a la web, donde podrás ver si hay una nueva actualización. La versión actual es: {1}
 1026#£La actualización no puede descargarse automáticamente en este ordenador (falta el MathMenu.dll de WordMat o es una versión antigua). Ahora serás redirigido a la página de descarga.
-1027#£Descargando el archivo de instalación
+1027#£Descargando
 1028#£El archivo de instalación no tiene una firma digital válida de Eduap. Ha sido eliminado de nuevo.
 1029#£El archivo de instalación no se descargó correctamente
 1030#£El archivo de instalación ha sido descargado. \nHaz clic en OK para iniciar la actualización. Se te pedirá que guardes y cierres Word.
@@ -1896,3 +1896,36 @@
 1895#£Texto grande
 1896#£Espacio como separador de miles
 1897#£Los números de los resultados se escriben con un espacio entre los millares, p. ej. 12 345 678. Los números escritos con espacios siempre se entienden.
+1898#£La expresión no es una ecuación, por lo que no puede resolverse.\nSi querías decir Calcular, usa el atajo de teclado Alt + B.
+1899#£Radio del sol
+1900#£Con unidades
+1901#£{1} seleccionadas
+1902#£Todas
+1903#£Sin la marca de verificación solo se escriben los números, por ejemplo, c=299792458 en lugar de c=299792458 m/s. Úsalo cuando las unidades estén desactivadas.
+1904#£Elige las unidades en las que se escriben los resultados, o escríbelas en el campo, separadas por comas. Un campo vacío da unidades SI.
+1905#£Magnitudes básicas
+1906#£Mecánica y energía
+1907#£Electricidad y radiación
+1908#£Longitud
+1909#£Masa
+1910#£Tiempo
+1911#£Corriente
+1912#£Temperatura
+1913#£Cantidad de sustancia
+1914#£Volumen
+1915#£Fuerza
+1916#£Energía
+1917#£Potencia
+1918#£Presión
+1919#£Frecuencia, actividad
+1920#£Carga
+1921#£Tensión
+1922#£Resistencia
+1923#£Capacitancia
+1924#£Campo magnético
+1925#£Dosis
+1926#£Ejemplo:
+1927#£Usadas recientemente:
+1928#£{1} no se utiliza, porque {2} precede y es del mismo tipo de unidad.
+1929#£Los resultados se escriben en unidades SI.
+1930#£Elige unidades
