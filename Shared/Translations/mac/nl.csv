@@ -953,7 +953,7 @@
 952#£Toont grafieken en punten in GeoGebra: in het GeoGebra-venster van WordMat met WordMat+, anders in de browser. Geen internet nodig.
 953#£Opent GeoGebra 5 en draagt de geselecteerde functies en definities over.
 954#£Opent (of ingebed) de Excel-sheets van WordMat voor grafieken en punten met de geselecteerde functies en de punten in de tabel.
-955#£Toont het lichaam van de geselecteerde functies in GeoGebra. De grafiek van het precept wordt 360 graden rond de x-as gedraaid om een 3D-object te cre‘ren. Een definitieset wordt geschreven na een komma, bijvoorbeeld f(x)=x^2, 0<=x<=2.
+955#£Toont het lichaam van de geselecteerde functies. De grafiek van het precept wordt 360 graden rond de x-as gedraaid om een 3D-object te cre‘ren. Een definitieset wordt geschreven na een komma, bijvoorbeeld f(x)=x^2, 0<=x<=2.
 956#£Statistiektabellen
 957#£Past een functie die je zelf schrijft, bijvoorbeeld f(x)=aáe^(báx)+c, aan de punten in de tabel. De parameters zijn de variabelen behalve de onafhankelijke variabele.
 958#£Excel-regressie

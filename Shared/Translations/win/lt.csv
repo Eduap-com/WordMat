@@ -953,7 +953,7 @@
 952#£Grafikai ir taskai rodomi GeoGebra: WordMat GeoGebra lange su WordMat+, kitu atveju narsykleje. Internetas nereikalingas.
 953#£Atidaro GeoGebra 5 ir perduoda pasirinktas funkcijas bei apibrezimus.
 954#£Atidaro (arba iterpia) WordMat Excel lenteles grafikams ir taskams su pasirinktomis funkcijomis ir lenteles taskais.
-955#£Rodo pasirinktu funkciju turini GeoGebra programoje. Priesaikos grafikas pasukamas 360 laipsniu aplink x asi, kad butu sukurtas 3D objektas. Po kablelio rasomas apibrezimu rinkinys, pvz., f(x)=x^2, 0<=x<=2.
+955#£Rodo pasirinktu funkciju turini. Priesaikos grafikas pasukamas 360 laipsniu aplink x asi, kad butu sukurtas 3D objektas. Po kablelio rasomas apibrezimu rinkinys, pvz., f(x)=x^2, 0<=x<=2.
 956#£Statistikos lenteles
 957#£Pritaiko funkcija, kuria rasote patys, pvz., f(x)=a·e^(b·x)+c, taskams lenteleje. Parametrai yra kintamieji, isskyrus nepriklausoma kintamaji.
 958#£Excel regresija

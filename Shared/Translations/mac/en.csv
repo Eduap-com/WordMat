@@ -953,7 +953,7 @@
 952#£Displays graphs and points in GeoGebra: in WordMat's GeoGebra window with WordMat+, otherwise in the browser. No internet required.
 953#£Opens GeoGebra 5 and transfers the selected functions and definitions.
 954#£Opens (or embeds) WordMat's Excel sheets for graphs and points with the selected functions and the points in the table.
-955#£Shows the body of the selected functions in GeoGebra. The graph of the precept is rotated 360 degrees around the x-axis to create a 3D object. A definition set is written after a comma, e.g. f(x)=x^2, 0<=x<=2.
+955#£Shows the body of the selected functions. The graph of the precept is rotated 360 degrees around the x-axis to create a 3D object. A definition set is written after a comma, e.g. f(x)=x^2, 0<=x<=2.
 956#£Statistics Charts
 957#£Adapts a function you write yourself, e.g. f(x)=aáe^(báx)+c, to the points in the table. The parameters are the variables other than the independent variable.
 958#£Excel regression

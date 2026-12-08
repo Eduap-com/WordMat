@@ -953,7 +953,7 @@
 952#£Wyswietla wykresy i punkty w GeoGebra: w oknie WordMat GeoGebra z WordMat+, w przeciwnym razie w przegladarce. Nie jest potrzebny internet.
 953#£Otwiera GeoGebra 5 i przesyla wybrane funkcje oraz definicje.
 954#£Otwiera (lub osadza) arkusze Excela WordMat z wykresami i punktami z wybranymi funkcjami oraz punktami w tabeli.
-955#£Pokazuje tresc wybranych funkcji w GeoGebra. Graf zasady jest obracany o 360 stopni wokól osi x, aby utworzyc obiekt 3D. Zbiór definicji zapisuje sie po przecinku, np. f(x)=x^2, 0<=x<=2.
+955#£Pokazuje tresc wybranych funkcji. Graf zasady jest obracany o 360 stopni wokól osi x, aby utworzyc obiekt 3D. Zbiór definicji zapisuje sie po przecinku, np. f(x)=x^2, 0<=x<=2.
 956#£Wykresy statystyczne
 957#£Dostosowuje funkcje, która sam napiszesz, np. f(x)=a·e^(b·x)+c, do punktów w tabeli. Parametry to zmienne inne niz zmienna niezalezna.
 958#£Regresja w Excelu

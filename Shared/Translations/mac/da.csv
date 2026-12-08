@@ -953,7 +953,7 @@
 952#£Viser grafer og punkter i GeoGebra: i WordMats GeoGebra-vindue med WordMat+, ellers i browseren. Kræver ikke internet.
 953#£Åbner GeoGebra 5 og overfører de valgte funktioner samt definitioner.
 954#£Åbner (eller indlejrer) WordMats Excel-ark til grafer og punkter med de valgte funktioner og punkterne i tabellen.
-955#£Viser omdrejningslegemet for de valgte funktioner i GeoGebra. Grafen for forskriften roteres 360 grader om x-aksen, så der opstår et 3D-objekt. En definitionsmængde skrives efter et komma, fx f(x)=x^2, 0<=x<=2.
+955#£Viser omdrejningslegemet for de valgte funktioner. Grafen for forskriften roteres 360 grader om x-aksen, så der opstår et 3D-objekt. En definitionsmængde skrives efter et komma, fx f(x)=x^2, 0<=x<=2.
 956#£Statistik diagrammer
 957#£Tilpasser en funktion du selv skriver, fx f(x)=a·e^(b·x)+c, til punkterne i tabellen. Parametrene er de andre variable end den uafhængige variabel.
 958#£Excel regression

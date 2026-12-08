@@ -953,7 +953,7 @@
 952#£Apresenta gráficos e pontos no GeoGebra: na janela GeoGebra do WordMat com o WordMat+, caso contrário no navegador. Não é necessária internet.
 953#£Abre o GeoGebra 5 e transfere as funções e definições selecionadas.
 954#£Abre (ou incorpora) as folhas Excel do WordMat para gráficos e pontos com as funções selecionadas e os pontos na tabela.
-955#£Mostra o corpo das funções selecionadas em GeoGebra. O gráfico do preceito é rodado 360 graus em torno do eixo x para criar um objeto 3D. Um conjunto de definições é escrito após uma vírgula, por exemplo, f(x)=x^2, 0<=x<=2.
+955#£Mostra o corpo das funções selecionadas. O gráfico do preceito é rodado 360 graus em torno do eixo x para criar um objeto 3D. Um conjunto de definições é escrito após uma vírgula, por exemplo, f(x)=x^2, 0<=x<=2.
 956#£Tabelas de Estatísticas
 957#£Adapta uma função que escreves tu próprio, por exemplo f(x)=a·e^(b·x)+c, aos pontos da tabela. Os parâmetros são as variáveis que não são a variável independente.
 958#£Regressão em Excel

@@ -953,7 +953,7 @@
 952#£NŠyttŠŠ kaaviot ja pisteet GeoGebrassa: WordMatin GeoGebra-ikkunassa WordMat+:lla, muuten selaimessa. InternetiŠ ei tarvita.
 953#£Avaa GeoGebra 5:n ja siirtŠŠ valitut funktiot ja mŠŠritelmŠt.
 954#£Avaa (tai upottaa) WordMatin Excel-taulukot kaavioille ja pisteille, joissa on valitut funktiot ja taulukon pisteet.
-955#£NŠyttŠŠ valittujen funktioiden rungon GeoGebrassa. Ohjeen graafi pyšritetŠŠn 360 astetta x-akselin ympŠri muodostaen 3D-objekti. MŠŠritelmŠjoukko kirjoitetaan pilkun jŠlkeen, esim. f(x)=x^2, 0<=x<=2.
+955#£NŠyttŠŠ valittujen funktioiden rungon. Ohjeen graafi pyšritetŠŠn 360 astetta x-akselin ympŠri muodostaen 3D-objekti. MŠŠritelmŠjoukko kirjoitetaan pilkun jŠlkeen, esim. f(x)=x^2, 0<=x<=2.
 956#£Tilastotaulukot
 957#£Mukauttaa itse kirjoittamasi funktion, esim. f(x)=aáe^(báx)+c, taulukon pisteisiin. Parametrit ovat muuttujia, jotka eivŠt ole riippumaton muuttuja.
 958#£Excel-regressio

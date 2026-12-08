@@ -953,7 +953,7 @@
 952#£Zeigt Diagramme und Punkte in GeoGebra an: im GeoGebra-Fenster von WordMat mit WordMat+, ansonsten im Browser. Kein Internet erforderlich.
 953#£Öffnet GeoGebra 5 und überträgt die ausgewählten Funktionen und Definitionen.
 954#£Öffnet (oder bettet) die Excel-Tabellen von WordMat für Graphen und Punkte mit den ausgewählten Funktionen und den Punkten in der Tabelle ein.
-955#£Zeigt den Körper der ausgewählten Funktionen in GeoGebra. Der Graph des Grundsatzes wird um 360 Grad um die x-Achse gedreht, um ein 3D-Objekt zu erzeugen. Eine Definitionsmenge wird nach einem Komma geschrieben, z. B. f(x)=x^2, 0<=x<=2.
+955#£Zeigt den Körper der ausgewählten Funktionen. Der Graph des Grundsatzes wird um 360 Grad um die x-Achse gedreht, um ein 3D-Objekt zu erzeugen. Eine Definitionsmenge wird nach einem Komma geschrieben, z. B. f(x)=x^2, 0<=x<=2.
 956#£Statistikdiagramme
 957#£Passt eine Funktion an, die du selbst schreibst, z. B. f(x)=a·e^(b·x)+c, an die Punkte in der Tabelle. Die Parameter sind die Variablen außer der unabhängigen Variablen.
 958#£Excel-Regression

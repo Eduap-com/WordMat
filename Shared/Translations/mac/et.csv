@@ -953,7 +953,7 @@
 952#£Kuvab graafikuid ja punkte GeoGebras: WordMati GeoGebra aknas WordMat+-ga, muidu brauseris. Internetti pole vaja.
 953#£Avab GeoGebra 5 ja kannab Ÿle valitud funktsioonid ja definitsioonid.
 954#£Avab (v›i manustab) WordMati Exceli tabelid graafikute ja punktide jaoks, kus on valitud funktsioonid ja punktid tabelis.
-955#£NŠitab valitud funktsioonide keha GeoGebras. Retsepti graafik pššratakse x-telje Ÿmber 360 kraadi, et luua 3D objekt. Definitsioonide hulk kirjutatakse komale, nt f(x)=x^2, 0<=x<=2.
+955#£NŠitab valitud funktsioonide keha. Retsepti graafik pššratakse x-telje Ÿmber 360 kraadi, et luua 3D objekt. Definitsioonide hulk kirjutatakse komale, nt f(x)=x^2, 0<=x<=2.
 956#£Statistikatabelid
 957#£Kohandub funktsiooni, mille sa ise kirjutad, nt f(x)=aáe^(báx)+c, tabeli punktidele. Parameetrid on muutujad, mis ei ole s›ltumatu muutuja.
 958#£Exceli regressioon

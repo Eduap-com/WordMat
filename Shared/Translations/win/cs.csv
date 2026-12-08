@@ -953,7 +953,7 @@
 952#£Zobrazuje grafy a body v GeoGebra: v okne WordMat GeoGebra s WordMat+, jinak v prohlízeci. Internet není potreba.
 953#£Otevre GeoGebra 5 a prenese vybrané funkce a definice.
 954#£Otevírá (nebo vkládá) WordMat Excel tabulky pro grafy a body s vybranými funkcemi a body v tabulce.
-955#£Ukazuje telo vybraných funkcí v GeoGebra. Graf predpisu je otocen o 360 stupnu kolem osy x, aby vznikl 3D objekt. Mnozina definic se zapisuje za cárkou, napr. f(x)=x^2, 0<=x<=2.
+955#£Ukazuje telo vybraných funkcí. Graf predpisu je otocen o 360 stupnu kolem osy x, aby vznikl 3D objekt. Mnozina definic se zapisuje za cárkou, napr. f(x)=x^2, 0<=x<=2.
 956#£Statistiky Tabulky
 957#£Prizpusobuje funkci, kterou si sami napísete, napr. f(x)=a·e^(b·x)+c, na body v tabulce. Parametry jsou promenné jiné nez nezávislá promenná.
 958#£Excel regrese
